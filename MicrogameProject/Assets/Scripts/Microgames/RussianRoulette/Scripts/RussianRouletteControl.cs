@@ -45,35 +45,39 @@ public class RussianRouletteControl : MonoBehaviour
         yield return new WaitForSeconds(2f);
         GameMaster.text = "Blue for you first, Red for me.";
 
-        if (Keyboard.current.spaceKey.isPressed == true && CoinFlipped == false) 
-        {
-            coinControl.FlipCoin();
-            StartCoroutine(Waiting());
-        }
-    }
+        state = RevolverState.Waiting;
+        yield return StartCoroutine(Waiting());
 
-    IEnumerator Waiting()
+        IEnumerator Waiting()
     {
     
         yield return new WaitUntil(() => turnOrder == 1 || turnOrder == 2);
 
         if (turnOrder == 1)
         {
-            StartCoroutine(JFirst());
             state = RevolverState.JimothyTurn;
+            Debug.Log("JimothyTurnBegins");
+            StartCoroutine(JFirst());
+            
         }
         
-        if (turnOrder == 2)
+        else if (turnOrder == 2)
         {
-            StartCoroutine(PFirst());
             state = RevolverState.PlayerTurn;
+            Debug.Log("PlayerTurnBegins");
+            StartCoroutine(PFirst());   
         }
-        yield return new WaitForSeconds(2f);
+        
+    }
+
+    
+        
     }
 
     IEnumerator PFirst()
     {
         GameMaster.text = "Lucky you... It chose Blue...";
+        yield return new WaitForSeconds(2f);
         GameMaster.text = "The Barrel Spins, The Game Begins";
         BulletChamber = Random.Range(1, 6);
         TurnCount += 1;
