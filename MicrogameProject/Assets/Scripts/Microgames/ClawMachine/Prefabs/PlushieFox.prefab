@@ -194,6 +194,7 @@ GameObject:
   - component: {fileID: 7854490570017722677}
   - component: {fileID: 6429120861363944561}
   - component: {fileID: 3224869505583051630}
+  - component: {fileID: 3122055258711363388}
   m_Layer: 0
   m_Name: PlushieFox
   m_TagString: Fox
@@ -332,6 +333,27 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1.1546123
   m_Center: {x: 0, y: 4.350291, z: 0.053090453}
+--- !u!65 &3122055258711363388
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2746165896804444318}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &6557738831404173913
 GameObject:
   m_ObjectHideFlags: 0
