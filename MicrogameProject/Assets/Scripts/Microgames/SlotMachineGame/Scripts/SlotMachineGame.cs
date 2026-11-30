@@ -12,8 +12,10 @@ public class SlotMachineGame : MicrogameBehaviour
     [SerializeField] private RectTransform playArea;
     
     [SerializeField] private TextMeshProUGUI progressText;
+    [SerializeField] private TextMeshProUGUI highscoreText;
     public int pointsRemaining = 5;
     public int pointsLeft;
+    public int HighScore;
 
     public SlotMachine SlotMachine;
 
@@ -22,6 +24,7 @@ public class SlotMachineGame : MicrogameBehaviour
             base.Begin(session);
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
+            HighScore = Random.Range(0, 10000);
             UpdateProgress();
             
         }
@@ -39,8 +42,8 @@ public class SlotMachineGame : MicrogameBehaviour
         
     public void UpdateProgress()
         {
-            
-            progressText.text = $"Points Left: {pointsLeft}";
+            highscoreText.text = $"HIGHSCORE:{HighScore}";
+            progressText.text = $"SCORE: {pointsLeft}";
         }
 
 }

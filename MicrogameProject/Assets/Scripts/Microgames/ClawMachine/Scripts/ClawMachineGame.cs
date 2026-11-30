@@ -17,7 +17,7 @@ public class ClawMachineGame : MicrogameBehaviour
     public GameObject BigPlushie;
     public GameObject LegendaryPlushie;
     [SerializeField] private TextMeshProUGUI progressText;
-    public int pointsRemaining = 5;
+    public int pointsRemaining;
 
     public ClawControl clawControl;
     public PlushieSpawner plushieSpawner;
@@ -49,7 +49,6 @@ public class ClawMachineGame : MicrogameBehaviour
         
     public void UpdateProgress()
         {
-            
             progressText.text = $"Points Left: {pointsLeft}";
         }
 

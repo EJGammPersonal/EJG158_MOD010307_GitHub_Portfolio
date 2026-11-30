@@ -1291,7 +1291,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &460824342
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5193,7 +5193,7 @@ MonoBehaviour:
   playArea: {fileID: 929963539}
   timerText: {fileID: 1364547712}
   resultText: {fileID: 1946587511}
-  durationSeconds: 60
+  durationSeconds: 120
 --- !u!4 &2000798823
 Transform:
   m_ObjectHideFlags: 0
