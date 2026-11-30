@@ -202,19 +202,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 41970024}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: ClawControl, Assembly-CSharp
-        m_MethodName: ClawMoving
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &41970024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3408,19 +3396,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1777851013}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 919132148346007319}
-        m_TargetAssemblyTypeName: ClawHingeScript, Assembly-CSharp
-        m_MethodName: ClawState
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1777851012
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4694,6 +4670,7 @@ MonoBehaviour:
   openVelocity: -100
   closeVelocity: 100
   motorPower: 100
+  button: {fileID: 1777851012}
 --- !u!114 &919132148346007320
 MonoBehaviour:
   m_ObjectHideFlags: 0

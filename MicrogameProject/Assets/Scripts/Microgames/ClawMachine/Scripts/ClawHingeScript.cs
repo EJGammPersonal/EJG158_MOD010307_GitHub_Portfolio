@@ -35,7 +35,7 @@ public class ClawHingeScript : MonoBehaviour
         {
             ClawState(false);
         }
-        else if(button.buttonPressed == true)
+        if(button.buttonPressed == true)
         {
             ClawState(true);
         }
