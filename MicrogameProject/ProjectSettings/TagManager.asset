@@ -10,6 +10,12 @@ TagManager:
   - Rail
   - DropZone
   - MachineFloor
+  - PlushieScored
+  - Fox
+  - Sheep
+  - Triple
+  - Jumbo
+  - Legendary
   layers:
   - Default
   - TransparentFX

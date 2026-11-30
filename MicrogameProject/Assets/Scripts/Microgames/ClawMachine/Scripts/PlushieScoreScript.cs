@@ -7,15 +7,15 @@ public class PlushieScoreScript : MonoBehaviour
     public void OnTriggerEnter(Collider plushieCollision)
     {   
         
-        if (plushieCollision.gameObject.CompareTag("Single"))
+        if (plushieCollision.gameObject.CompareTag("Fox"))
         {
-            Debug.Log("PlushieSingleDetected");
+            Debug.Log("PlushieFoxDetected");
             clawMachineGame.pointsLeft = -5;
             Debug.Log("FoxPlushieScored");
         }
-        if (plushieCollision.gameObject.CompareTag("Double"))
+        if (plushieCollision.gameObject.CompareTag("Sheep"))
         {
-            Debug.Log("PlushieDoubleDetected");
+            Debug.Log("PlushieSheepDetected");
             clawMachineGame.pointsLeft = -5;
             Debug.Log("SheepPlushieScored");
         }
