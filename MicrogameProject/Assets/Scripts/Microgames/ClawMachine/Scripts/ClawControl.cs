@@ -58,24 +58,24 @@ public class ClawControl : MonoBehaviour
         
 
 
-        if (Keyboard.current.gKey.isPressed == true && ClawMovePressed == true && ClawDownThisTurn == true && ClawGrabThisTurn == false)
-        {   
-            // anim.SetTrigger("Grab");
-            ClawGrabThisTurn = true;
-            ClawGrabPressed = true;
-            // ClawMovePressed = false;
-            // ClawDownPressed = false;
-            // ClawUsedThisTurn = false;
-            // ClawDownThisTurn = false;
-            rb.linearVelocity = Vector3.zero;
+        // if (Keyboard.current.gKey.isPressed == true && ClawMovePressed == true && ClawDownThisTurn == true && ClawGrabThisTurn == false)
+        // {   
+        //     // anim.SetTrigger("Grab");
+        //     ClawGrabThisTurn = true;
+        //     ClawGrabPressed = true;
+        //     // ClawMovePressed = false;
+        //     // ClawDownPressed = false;
+        //     // ClawUsedThisTurn = false;
+        //     // ClawDownThisTurn = false;
+        //     rb.linearVelocity = Vector3.zero;
 
-        }
+        // }
 
-        if (Keyboard.current.wKey.isPressed == true && ClawMovePressed == true  && ClawDownThisTurn == true && ClawGrabThisTurn == true && ClawUpThisTurn == false || ClawUpButton.buttonPressed == true && ClawMovePressed == true && ClawDownThisTurn == true && ClawGrabThisTurn == true && ClawUpThisTurn == false)
+        if (Keyboard.current.wKey.isPressed == true && ClawMovePressed == true  && ClawDownThisTurn == true && ClawUpThisTurn == false || ClawUpButton.buttonPressed == true && ClawMovePressed == true && ClawDownThisTurn == true && ClawUpThisTurn == false)
         {   
              ClawUpPressed = true;
              ClawUpThisTurn = true;
-            rb.AddRelativeForce(0,10,0);
+            rb.AddRelativeForce(0,30,0);
          }
        }
     
@@ -108,11 +108,37 @@ public class ClawControl : MonoBehaviour
          if (ClawUpInput == true && ClawMovePressed == true && ClawDownThisTurn == true)
         {
             Debug.Log("Claw Up");
-            rb.AddRelativeForce(0,10,0);
+            rb.AddRelativeForce(0,30,0);
             ClawUpThisTurn = true;  
         }
 
     }
+
+    public void OnTriggerEnter(Collider Railcollision)
+    {   
+        
+        if (Railcollision.gameObject.CompareTag("Rail"))
+        {
+            Debug.Log("Rail Collision Detected, Game controller taking over");
+            if(ClawUpThisTurn == true)
+            {
+            rb.AddRelativeForce(-20,-30, 0);
+            }
+           Debug.Log("Rail Force Applied");
+        }
+
+        if (Railcollision.gameObject.CompareTag("DropZone"))
+        {
+            Debug.Log("Dropzone Collider detected, Resetting inputs and force");
+            if(ClawUpThisTurn == true)
+            {
+                rb.AddRelativeForce(20, 0, 0);
+                ClawUsedThisTurn = false;
+                ClawDownThisTurn = false;
+                ClawUpThisTurn = false;
+                Debug.Log("Claw Reset");
+            }
+        }
 
     // public void OnCollisionEnter(Collision collision)
     // {
@@ -124,5 +150,6 @@ public class ClawControl : MonoBehaviour
     //     }
     // }
 
+    }
 }
 

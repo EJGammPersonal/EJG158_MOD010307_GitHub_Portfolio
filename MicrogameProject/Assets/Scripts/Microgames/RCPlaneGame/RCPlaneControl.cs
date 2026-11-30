@@ -138,7 +138,7 @@ public class RCPlaneControl : MicrogameBehaviour
         {
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
-            rCPlaneGame.pointsLeft -= 3;
+            rCPlaneGame.pointsRemaining -= 3;
             Debug.Log("RingMid");
         }
 
@@ -146,7 +146,7 @@ public class RCPlaneControl : MicrogameBehaviour
         {
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
-            rCPlaneGame.pointsLeft -= 5;
+            rCPlaneGame.pointsRemaining -= 5;
             rCPlaneGame.RingsCollected();
             Debug.Log("RingHigh");
         }
