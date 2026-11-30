@@ -39,7 +39,7 @@ public class ClawControl : MonoBehaviour
        if (!GameOn) return;
        {
 
-        if (Keyboard.current.spaceKey.isPressed == true && ClawUsedThisTurn == false || ClawButton.buttonPressed == true && ClawUsedThisTurn == false)
+        if (Keyboard.current.dKey.isPressed == true && ClawUsedThisTurn == false || ClawButton.buttonPressed == true && ClawUsedThisTurn == false)
         {
             ClawMovePressed = true;
             ClawUsedThisTurn = true;
@@ -122,7 +122,7 @@ public class ClawControl : MonoBehaviour
             Debug.Log("Rail Collision Detected, Game controller taking over");
             if(ClawUpThisTurn == true)
             {
-            rb.AddRelativeForce(-20,-30, 0);
+            rb.AddRelativeForce(-20, -10, 0);
             }
            Debug.Log("Rail Force Applied");
         }
@@ -138,6 +138,11 @@ public class ClawControl : MonoBehaviour
                 ClawUpThisTurn = false;
                 Debug.Log("Claw Reset");
             }
+        if (Railcollision.gameObject.CompareTag("MachineFloor"))
+        {
+            ClawUpInput = true;
+            ClawMoveUp(); 
+        }
         }
 
     // public void OnCollisionEnter(Collision collision)

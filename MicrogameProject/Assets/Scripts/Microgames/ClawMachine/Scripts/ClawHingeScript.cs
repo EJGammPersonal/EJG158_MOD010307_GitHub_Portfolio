@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class ClawHingeScript : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public class ClawHingeScript : MonoBehaviour
     public float openVelocity = -100f;
     public float closeVelocity = 100f;
     public float motorPower = 100f;
+    public MyButton button;
 
     public void ClawState(bool closing)
     {
@@ -30,6 +32,14 @@ public class ClawHingeScript : MonoBehaviour
             ClawState(true);
         }
        else if(Keyboard.current.spaceKey.isPressed == false)
+        {
+            ClawState(false);
+        }
+        else if(button.buttonPressed == true)
+        {
+            ClawState(true);
+        }
+        else if(button.buttonPressed == false)
         {
             ClawState(false);
         }

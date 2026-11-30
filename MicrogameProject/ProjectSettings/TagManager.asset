@@ -7,6 +7,9 @@ TagManager:
   - High
   - Mid
   - Low
+  - Rail
+  - DropZone
+  - MachineFloor
   layers:
   - Default
   - TransparentFX
