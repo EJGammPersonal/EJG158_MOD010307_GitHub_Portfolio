@@ -20,6 +20,7 @@ public class ClawControl : MonoBehaviour
     public bool ClawUpInput;
     public bool ClawGrabInput;
     public int tokens;
+    public CameraScript cameraScript;
     public MyButton ClawButton;
     public MyButton ClawDownButton;
 
@@ -45,6 +46,7 @@ public class ClawControl : MonoBehaviour
             ClawUsedThisTurn = true;
             tokens =- 1;
             rb.AddRelativeForce(40,0,0);
+            cameraScript.Right();
         }
 
         if (Keyboard.current.sKey.isPressed == true && ClawMovePressed == true  && ClawDownThisTurn == false || ClawDownButton.buttonPressed == true && ClawMovePressed == true && ClawDownThisTurn == false)
@@ -52,6 +54,7 @@ public class ClawControl : MonoBehaviour
             ClawDownPressed = true;
             ClawDownThisTurn = true;
             rb.AddRelativeForce(-40,-20,0);
+            cameraScript.Left();
             // anim.SetTrigger("Action");
         }
 
@@ -75,7 +78,7 @@ public class ClawControl : MonoBehaviour
         {   
              ClawUpPressed = true;
              ClawUpThisTurn = true;
-            rb.AddRelativeForce(0,30,0);
+             rb.AddRelativeForce(0,30,0);
          }
        }
     
@@ -84,8 +87,9 @@ public class ClawControl : MonoBehaviour
     {
         if (ClawMovePressed == true && ClawUsedThisTurn == false)
         {
-            rb.AddRelativeForce(20,0,0);
+            rb.AddRelativeForce(40,0,0);
             ClawUsedThisTurn = true;
+            cameraScript.Right();
         }
 
     }
@@ -95,8 +99,9 @@ public class ClawControl : MonoBehaviour
         if (ClawDownInput == true && ClawMovePressed == true && ClawDownThisTurn == false)
         {
             Debug.Log("Claw Down");
-            rb.AddRelativeForce(-20,-20,0);
+            rb.AddRelativeForce(-40,-20,0);
             ClawDownThisTurn = true;
+            cameraScript.Left();
             // anim.SetTrigger("Action");
             
         }
@@ -123,6 +128,7 @@ public class ClawControl : MonoBehaviour
             if(ClawUpThisTurn == true)
             {
             rb.AddRelativeForce(-20, -10, 0);
+            cameraScript.Left();
             }
            Debug.Log("Rail Force Applied");
         }
@@ -137,6 +143,7 @@ public class ClawControl : MonoBehaviour
                 ClawDownThisTurn = false;
                 ClawUpThisTurn = false;
                 Debug.Log("Claw Reset");
+                cameraScript.Stop();
             }
         if (Railcollision.gameObject.CompareTag("MachineFloor"))
         {
