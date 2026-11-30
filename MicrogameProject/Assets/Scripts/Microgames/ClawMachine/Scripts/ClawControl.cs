@@ -128,7 +128,7 @@ public class ClawControl : MonoBehaviour
             if(ClawUpThisTurn == true)
             {
             rb.AddRelativeForce(-20, -10, 0);
-            cameraScript.Left();
+            cameraScript.Rail();
             }
            Debug.Log("Rail Force Applied");
         }

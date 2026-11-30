@@ -20,7 +20,12 @@ public class CameraScript : MonoBehaviour
     
     public void Stop()
     {
-            rb.AddRelativeForce(40,0,0);
+            rb.AddRelativeForce(20,0,0);
+    }
+
+    public void Rail()
+    {
+        rb.AddRelativeForce(-20,0,0);
     }
 }
 

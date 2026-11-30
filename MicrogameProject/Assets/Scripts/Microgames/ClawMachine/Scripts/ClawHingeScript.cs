@@ -27,21 +27,14 @@ public class ClawHingeScript : MonoBehaviour
 
     void Update()
     {
-        if(Keyboard.current.spaceKey.isPressed == true)
+        if(Keyboard.current.spaceKey.isPressed == true || button.buttonPressed == true)
         {
             ClawState(true);
         }
-       else if(Keyboard.current.spaceKey.isPressed == false)
+       else if(Keyboard.current.spaceKey.isPressed == false && button.buttonPressed == false)
         {
             ClawState(false);
         }
-        if(button.buttonPressed == true)
-        {
-            ClawState(true);
-        }
-        else if(button.buttonPressed == false)
-        {
-            ClawState(false);
-        }
+        
     }
 }
