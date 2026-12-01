@@ -34,18 +34,42 @@ public class SwitchDown : MonoBehaviour
         
     }
 
-    public void Pull1()
+    public void PullSwitch()
     {
-        Debug.Log("Pull1Called");
-        if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Waiting)
+        if(pullCount == 0)
         {
-        state = SwitchPulls.Pull1;
-        pullCount += 1;
-        anim.SetTrigger("Pull");
-        StartCoroutine(Pull1Function());
-        Debug.Log("Pull1Completed ");
+            pullCount += 1;
+            anim.SetTrigger("Pull");
+            state = SwitchPulls.Pull1;
+            StartCoroutine(Pull1Function());
+        }
+        else if (pullCount == 1)
+        {
+            pullCount += 1;
+            anim.SetTrigger("Pull");
+            state = SwitchPulls.Pull2;
+            StartCoroutine(Pull2Function());
+        }
+        else if (pullCount == 2)
+        {
+            pullCount += 1;
+            anim.SetTrigger("Pull");
+            state = SwitchPulls.Pull3;
+            StartCoroutine(Pull3Function());
         }
     }
+    // public void Pull1()
+    // {
+    //     Debug.Log("Pull1Called");
+    //     if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Waiting)
+    //     {
+    //     state = SwitchPulls.Pull1;
+    //     pullCount += 1;
+    //     anim.SetTrigger("Pull");
+    //     StartCoroutine(Pull1Function());
+    //     Debug.Log("Pull1Completed ");
+    //     }
+    // }
 
     IEnumerator Pull1Function()
     {
@@ -59,16 +83,16 @@ public class SwitchDown : MonoBehaviour
         Debug.Log("Pull1FunctionCompleted");
     }
 
-    public void Pull2()
-    {
-        if(Keyboard.current.spaceKey.isPressed == true)
-        {
-            state = SwitchPulls.Pull2;
-            pullCount += 1;
-            anim.SetTrigger("Pull");
-            StartCoroutine(Pull2Function());
-        }
-    }
+    // public void Pull2()
+    // {
+    //     if(Keyboard.current.spaceKey.isPressed == true)
+    //     {
+    //         state = SwitchPulls.Pull2;
+    //         pullCount += 1;
+    //         anim.SetTrigger("Pull");
+    //         StartCoroutine(Pull2Function());
+    //     }
+    // }
 
     IEnumerator Pull2Function()
     {
@@ -80,16 +104,16 @@ public class SwitchDown : MonoBehaviour
         StartCoroutine(Transition());
     }
 
-    public void Pull3()
-    {
-        if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Transition)
-        {
-        state = SwitchPulls.Pull3;
-        pullCount += 1;
-        anim.SetTrigger("Pull");
-        StartCoroutine(Pull3Function());
-        }
-    }
+    // public void Pull3()
+    // {
+    //     if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Transition)
+    //     {
+    //     state = SwitchPulls.Pull3;
+    //     pullCount += 1;
+    //     anim.SetTrigger("Pull");
+    //     StartCoroutine(Pull3Function());
+    //     }
+    // }
 
     IEnumerator Pull3Function()
     {
@@ -107,17 +131,17 @@ public class SwitchDown : MonoBehaviour
         if (pullCount == 0)
         {
             state = SwitchPulls.Pull1;
-            Pull1();
+            PullSwitch();
         }
         else if (pullCount == 1)
         {
             state = SwitchPulls.Pull2;
-            Pull2();
+            PullSwitch();
         }
         else if (pullCount == 2)
         {
             state = SwitchPulls.Pull3;
-            Pull3();
+            PullSwitch();
         }
         else if (pullCount == 3)
         {

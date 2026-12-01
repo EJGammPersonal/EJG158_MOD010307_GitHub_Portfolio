@@ -28,6 +28,7 @@ public class SlotMachineGame : MicrogameBehaviour
             SwitchDown.GameOn();
             HighScore = Random.Range(0, 10000);
             UpdateProgress();
+            Debug.Log("MicrogameBehaviourStarted");
             
         }
 
