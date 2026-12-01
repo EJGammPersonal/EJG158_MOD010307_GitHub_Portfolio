@@ -9,6 +9,7 @@ public class RCPlaneControl : MicrogameBehaviour
     public float thrusterPower = 1;
     public float topSpeed = 20f;
     public float lift = 1f;
+    
 
     public float turnSpeed = 0.05f;
 
@@ -21,6 +22,8 @@ public class RCPlaneControl : MicrogameBehaviour
     public MyButton downButton;
     public MyButton leftButton;
     public MyButton rightButton;
+    public MyButton rotateLeftButton;
+    public MyButton rotateRightButton;
 
 
     public bool speedActive;
@@ -93,6 +96,16 @@ public class RCPlaneControl : MicrogameBehaviour
            // }
         }
 
+        if (Keyboard.current.qKey.isPressed || rotateLeftButton.buttonPressed == true)
+        {
+            transform.Rotate(Vector3.forward * turnSpeed);
+        }
+
+        if (Keyboard.current.eKey.isPressed || rotateRightButton.buttonPressed == true)
+        {
+            transform.Rotate(Vector3.back * turnSpeed);
+        }
+
         if (speedActive == true)
         {
             if (thrusterPower > topSpeed)
@@ -131,6 +144,7 @@ public class RCPlaneControl : MicrogameBehaviour
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 1;
+            rCPlaneGame.RingsCollected();
             Debug.Log("RingLow");
         }
 
@@ -139,6 +153,7 @@ public class RCPlaneControl : MicrogameBehaviour
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 3;
+            rCPlaneGame.RingsCollected();
             Debug.Log("RingMid");
         }
 
@@ -175,5 +190,15 @@ public class RCPlaneControl : MicrogameBehaviour
     public void right()
     {
         transform.Rotate(Vector3.down * turnSpeed);
+    }
+
+    public void rotateLeft()
+    {
+        transform.Rotate(Vector3.forward * turnSpeed);
+    }
+
+    public void rotateRight()
+    {
+        transform.Rotate(Vector3.back * turnSpeed);
     }
 }

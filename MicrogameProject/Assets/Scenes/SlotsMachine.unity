@@ -465,7 +465,7 @@ MonoBehaviour:
   playArea: {fileID: 1564665008}
   timerText: {fileID: 0}
   resultText: {fileID: 1333031690}
-  durationSeconds: 10
+  durationSeconds: 5000
 --- !u!4 &231952048
 Transform:
   m_ObjectHideFlags: 0
@@ -564,45 +564,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 231952047}
         m_TargetAssemblyTypeName: MicrogameCourse.Framework.MicrogameSession, Assembly-CSharp
         m_MethodName: StartGame
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: RingSpawnScript, Assembly-CSharp
-        m_MethodName: SpawnRingLow
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: RingSpawnScript, Assembly-CSharp
-        m_MethodName: SpawnRingMid
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: RingSpawnScript, Assembly-CSharp
-        m_MethodName: SpawnRingHigh
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1404,8 +1368,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MicrogameCourse.Microgames.SlotMachineGame
   playArea: {fileID: 1032559305}
   progressText: {fileID: 908703889}
+  highscoreText: {fileID: 1060054433}
   pointsRemaining: 5
   pointsLeft: 0
+  HighScore: 0
   SlotMachine: {fileID: 1918352799}
 --- !u!4 &730807075
 Transform:
@@ -2273,7 +2239,7 @@ GameObject:
   - component: {fileID: 1060054434}
   - component: {fileID: 1060054433}
   m_Layer: 5
-  m_Name: resultText (1)
+  m_Name: Highscore Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
