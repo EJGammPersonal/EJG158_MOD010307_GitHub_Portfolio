@@ -1,10 +1,17 @@
 using UnityEngine;
 
 public class SlotWheels : MonoBehaviour
+
+
 {
-   
+   public GameObject CylinderOne;
+    public GameObject CylinderTwo;
+    public GameObject CylinderThree;
+    
     void Update()
     {
-    transform.Rotate (0,0,180*Time.deltaTime); //rotates 50 degrees per second around z axis
+    CylinderOne.transform.Rotate (0,0,180*Time.deltaTime);
+    CylinderTwo.transform.Rotate (0,0,360*Time.deltaTime); 
+    CylinderThree.transform.Rotate (0,0,480*Time.deltaTime); 
     }
 }

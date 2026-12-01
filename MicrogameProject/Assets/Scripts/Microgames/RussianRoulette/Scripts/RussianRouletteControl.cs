@@ -5,13 +5,15 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 using UnityEngine.UI;
-public enum RevolverState {Loading, Waiting, PFirst, JFirst, PlayerTurn, JimothyTurn, PlayerShooting, JimothyShooting, Victory, Dead}
+
+
 
 public class RussianRouletteControl : MonoBehaviour
 {
     public GameObject revolver;
     public GameObject Jimothy;
     public GameObject bullet;
+    public enum RevolverState {Loading, Waiting, PFirst, JFirst, PlayerTurn, JimothyTurn, PlayerShooting, JimothyShooting, Victory, Dead}
     public RevolverState state;
     public bool CoinFlipped = false;
     public int BulletChamber;
