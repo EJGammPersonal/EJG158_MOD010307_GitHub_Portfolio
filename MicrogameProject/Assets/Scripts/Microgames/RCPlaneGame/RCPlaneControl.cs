@@ -121,12 +121,12 @@ public class RCPlaneControl : MicrogameBehaviour
 
         void FixedUpdate()
         {
-            // tilt = Input.acceleration.x * 90;
-            // tiltvertical = Input.acceleration.y * 90;
-            // transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
-            // transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
-            // Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
-            // rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
+            tilt = Input.acceleration.x * 90;
+            tiltvertical = Input.acceleration.y * 90;
+            transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
+            transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
+            Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
+            rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
         }
 
        // {
