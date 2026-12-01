@@ -4,7 +4,6 @@ using UnityEngine.UI;
 using MicrogameCourse.Framework;
 using System;
 using MicrogameCourse.Microgames;
-using System.Diagnostics;
 using System.Collections;
 public class SwitchDown : MonoBehaviour
 {
@@ -26,35 +25,38 @@ public class SwitchDown : MonoBehaviour
     public void Start()
     {
         anim = GetComponent<Animator>();
-        
     }
     public void GameOn()
     {
+        Debug.Log("SwitchDownGameOnCalled");
         state = SwitchPulls.Waiting;
-        if (Keyboard.current.spaceKey.isPressed == true)
-        {
-            Pull1();
-        }
+        StartCoroutine(Transition());
+        
     }
 
     public void Pull1()
     {
-        if(Keyboard.current.spaceKey.isPressed == true)
+        Debug.Log("Pull1Called");
+        if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Waiting)
         {
         state = SwitchPulls.Pull1;
         pullCount += 1;
+        anim.SetTrigger("Pull");
         StartCoroutine(Pull1Function());
+        Debug.Log("Pull1Completed ");
         }
     }
 
     IEnumerator Pull1Function()
     {
+        Debug.Log("Pull1FunctionCalled");
         yield return new WaitForSeconds(0.5f);
         slotWheels.CylinderOne.transform.Rotate(0, 0, 0 * Time.deltaTime);
         yield return new WaitForSeconds(0.5f);
         SlotMachine.SwitchUsed();
         state = SwitchPulls.Transition;
         StartCoroutine(Transition());
+        Debug.Log("Pull1FunctionCompleted");
     }
 
     public void Pull2()
@@ -63,6 +65,7 @@ public class SwitchDown : MonoBehaviour
         {
             state = SwitchPulls.Pull2;
             pullCount += 1;
+            anim.SetTrigger("Pull");
             StartCoroutine(Pull2Function());
         }
     }
@@ -79,10 +82,11 @@ public class SwitchDown : MonoBehaviour
 
     public void Pull3()
     {
-        if(Keyboard.current.spaceKey.isPressed == true)
+        if(Keyboard.current.spaceKey.isPressed == true && state == SwitchPulls.Transition)
         {
         state = SwitchPulls.Pull3;
         pullCount += 1;
+        anim.SetTrigger("Pull");
         StartCoroutine(Pull3Function());
         }
     }
@@ -100,13 +104,20 @@ public class SwitchDown : MonoBehaviour
     IEnumerator Transition()
     {
         yield return new WaitForSeconds(0.5f);
-        if (pullCount == 1)
+        if (pullCount == 0)
+        {
+            state = SwitchPulls.Pull1;
+            Pull1();
+        }
+        else if (pullCount == 1)
         {
             state = SwitchPulls.Pull2;
+            Pull2();
         }
         else if (pullCount == 2)
         {
             state = SwitchPulls.Pull3;
+            Pull3();
         }
         else if (pullCount == 3)
         {

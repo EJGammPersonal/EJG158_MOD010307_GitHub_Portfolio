@@ -16,6 +16,7 @@ public class SlotMachineGame : MicrogameBehaviour
     public int pointsRemaining = 5;
     public int pointsLeft;
     public int HighScore;
+    public SwitchDown SwitchDown;
 
     public SlotMachine SlotMachine;
 
@@ -24,6 +25,7 @@ public class SlotMachineGame : MicrogameBehaviour
             base.Begin(session);
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
+            SwitchDown.GameOn();
             HighScore = Random.Range(0, 10000);
             UpdateProgress();
             

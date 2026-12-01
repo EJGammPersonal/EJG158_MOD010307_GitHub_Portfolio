@@ -956,10 +956,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1429559996}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
 --- !u!4 &350962171 stripped
 Transform:
@@ -1083,35 +1080,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
   m_PrefabInstance: {fileID: 1004830323}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &504354008
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 504354007}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e747f31f3393f0148b425c2cba44e946, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlotWheels
 --- !u!1 &552128465 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
   m_PrefabInstance: {fileID: 3823826895364858373}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &552128466
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 552128465}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e747f31f3393f0148b425c2cba44e946, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlotWheels
 --- !u!1 &615808613
 GameObject:
   m_ObjectHideFlags: 0
@@ -1347,6 +1320,7 @@ GameObject:
   m_Component:
   - component: {fileID: 730807075}
   - component: {fileID: 730807074}
+  - component: {fileID: 730807076}
   m_Layer: 0
   m_Name: SlotMachineGame
   m_TagString: Untagged
@@ -1388,6 +1362,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &730807076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730807073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e747f31f3393f0148b425c2cba44e946, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotWheels
+  CylinderOne: {fileID: 552128465}
+  CylinderTwo: {fileID: 504354007}
+  CylinderThree: {fileID: 1429559995}
 --- !u!1 &807442686
 GameObject:
   m_ObjectHideFlags: 0
@@ -1854,10 +1843,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 504354008}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
 --- !u!4 &1004830324 stripped
 Transform:
@@ -2747,18 +2733,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
   m_PrefabInstance: {fileID: 350962170}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1429559996
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1429559995}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e747f31f3393f0148b425c2cba44e946, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlotWheels
 --- !u!1 &1467717034
 GameObject:
   m_ObjectHideFlags: 0
@@ -4109,6 +4083,9 @@ MonoBehaviour:
   SlotMachine2: {fileID: 1467717039}
   SlotMachine3: {fileID: 265595990}
   scoreWeighting: {fileID: 1581736636}
+  state: 0
+  slotWheels: {fileID: 0}
+  pullCount: 0
 --- !u!1001 &3823826895364858373
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4168,10 +4145,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2331169735942609857, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 552128466}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 58174b79453d3ca4aac1f57cf98f51c4, type: 3}
 --- !u!4 &3823826895364858374 stripped
 Transform:
