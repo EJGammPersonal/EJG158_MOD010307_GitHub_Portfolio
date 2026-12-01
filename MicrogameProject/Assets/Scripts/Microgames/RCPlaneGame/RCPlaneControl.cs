@@ -9,7 +9,8 @@ public class RCPlaneControl : MicrogameBehaviour
     public float thrusterPower = 1;
     public float topSpeed = 20f;
     public float lift = 1f;
-    
+    public float tilt;
+    public float tiltvertical;
 
     public float turnSpeed = 0.05f;
 
@@ -110,11 +111,22 @@ public class RCPlaneControl : MicrogameBehaviour
         {
             if (thrusterPower > topSpeed)
             rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxSpeed);
+            
 
             else if(thrusterPower < topSpeed)
             rb.AddForce(transform.forward * thrusterPower);
             rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxSpeed);
-            
+            FixedUpdate();
+        }
+
+        void FixedUpdate()
+        {
+            tilt = Input.acceleration.x * 90;
+            tiltvertical = Input.acceleration.y * 90;
+            transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
+            transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
+            Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
+            rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
         }
 
        // {
