@@ -48,7 +48,7 @@ TagManager:
   - 
   - 
   - 
-  - Table
+  - Buttons
   m_SortingLayers:
   - name: Default
     uniqueID: 0
