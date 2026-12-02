@@ -30,7 +30,7 @@ public class SlotMachineGame : MicrogameBehaviour
             HighScore = Random.Range(0, 100);
             UpdateProgress();
             Debug.Log("MicrogameBehaviourStarted");
-            Session.Paused = true;
+            //Session.Paused = true;
         }
     
 

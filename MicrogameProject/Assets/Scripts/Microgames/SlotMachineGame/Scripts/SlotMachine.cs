@@ -44,6 +44,7 @@ public class SlotMachine : MonoBehaviour
     public bool Switch = false;
     public Transform slotLocation;
     private GameObject currentResult;
+    public bool FairPlay = false;
     
     [SerializeField] private GameObject[] SlotSprites;
     List<GameObject> SlotResults = new List<GameObject>();
@@ -70,10 +71,22 @@ public class SlotMachine : MonoBehaviour
         Debug.Log("SpinsAttempted");
     }
 
+    public void FairPlayOn()
+    {
+        FairPlay = true;
+    }
+
     public void SwitchUsed()
     {
+        if(FairPlay == false)
         {
             ShowResults();
+            SlotSpinCount--;
+            Switch = true;
+        }
+        else if(FairPlay == true)
+        {
+            SpinBasedPull();
             SlotSpinCount--;
             Switch = true;
         }
@@ -154,43 +167,53 @@ public class SlotMachine : MonoBehaviour
     {
         if(SlotCylinder.transform.rotation.z >= 0 && SlotCylinder.transform.rotation.z <= 36)
         {
-            Instantiate(CylinderBar, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderBar, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Bar;
         }
         else if(SlotCylinder.transform.rotation.z >= 36 && SlotCylinder.transform.rotation.z <= 72)
         {
-            Instantiate(CylinderSevens, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderSevens, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Sevens;
         }
         else if(SlotCylinder.transform.rotation.z >= 72 && SlotCylinder.transform.rotation.z <= 108)
         {
-            Instantiate(CylinderLemon, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderLemon, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Lemon;
         }
         else if(SlotCylinder.transform.rotation.z >= 108 && SlotCylinder.transform.rotation.z <= 144)
         {
-            Instantiate(CylinderHeart, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderHeart, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Heart;
         }
         else if(SlotCylinder.transform.rotation.z >= 144 && SlotCylinder.transform.rotation.z <= 180)
         {
-            Instantiate(CylinderClover, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderClover, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Clover;
         }
-        else if(SlotCylinder.transform.rotation.z >= 180 && SlotCylinder.transform.rotation.z <= 216)
+        else if(SlotCylinder.transform.rotation.z >= -180 && SlotCylinder.transform.rotation.z <= -144)
         {
-            Instantiate(CylinderCleat, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderCleat, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Cleat;
         }
-        else if(SlotCylinder.transform.rotation.z >= 216 && SlotCylinder.transform.rotation.z <= 252)
+        else if(SlotCylinder.transform.rotation.z >= -144 && SlotCylinder.transform.rotation.z <= -108)
         {
-            Instantiate(CylinderCherry, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderCherry, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Cherry;
         }
-        else if(SlotCylinder.transform.rotation.z >= 252 && SlotCylinder.transform.rotation.z <= 288)
+        else if(SlotCylinder.transform.rotation.z >= -108 && SlotCylinder.transform.rotation.z <= -72)
         {
-            Instantiate(CylinderBell, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderBell, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.Bell;
         }
-        else if(SlotCylinder.transform.rotation.z >= 288 && SlotCylinder.transform.rotation.z <= 324)
+        else if(SlotCylinder.transform.rotation.z >= -72 && SlotCylinder.transform.rotation.z <= -36)
         {
-            Instantiate(CylinderBarBarBar, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderBarBarBar, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.BarBarBar;
         }
-        else if(SlotCylinder.transform.rotation.z >= 324 && SlotCylinder.transform.rotation.z <= 360)
+        else if(SlotCylinder.transform.rotation.z >= -36 && SlotCylinder.transform.rotation.z <= 0)
         {
-            Instantiate(CylinderBarBar, CylinderLocation.position, Quaternion.identity);
+            Instantiate(CylinderBarBar, CylinderLocation.position, new Quaternion(0, 90, 0, 0));
+            scoreWeighting.a = ScoreWeighting.ResultSprite.BarBar;
         }
          
     }
