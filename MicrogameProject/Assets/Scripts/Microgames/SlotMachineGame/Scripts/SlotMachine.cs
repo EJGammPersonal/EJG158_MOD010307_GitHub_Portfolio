@@ -166,12 +166,14 @@ public class SlotMachine : MonoBehaviour
         Switch = false;
         SlotCylinder.SetActive(true);
         Destroy(currentResult);
+        Destroy(GameObject.FindWithTag("resultCylinder"));
     }
 
     
 
     public void SpinBasedPull()
     {
+        
         if(slotRotation >= 0 && slotRotation < 36)
         {
             Instantiate(CylinderBar, CylinderLocation.position, Quaternion.Euler(0, 90, 0));
