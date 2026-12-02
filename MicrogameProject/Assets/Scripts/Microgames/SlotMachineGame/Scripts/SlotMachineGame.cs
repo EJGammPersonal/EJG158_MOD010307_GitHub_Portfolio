@@ -10,7 +10,7 @@ namespace MicrogameCourse.Microgames
 public class SlotMachineGame : MicrogameBehaviour
 {
     [SerializeField] private RectTransform playArea;
-    
+
     [SerializeField] private TextMeshProUGUI progressText;
     [SerializeField] private TextMeshProUGUI highscoreText;
     public int pointsRemaining;
@@ -30,8 +30,9 @@ public class SlotMachineGame : MicrogameBehaviour
             HighScore = Random.Range(0, 100);
             UpdateProgress();
             Debug.Log("MicrogameBehaviourStarted");
-            
+            Session.Paused = true;
         }
+    
 
     public void tokensLeft()
         {

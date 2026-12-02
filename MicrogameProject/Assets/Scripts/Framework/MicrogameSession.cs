@@ -9,12 +9,14 @@ namespace MicrogameCourse.Framework
     {
         private enum Phase { Ready, Playing, Results }
         [SerializeField] private MicrogameBehaviour game;
+        [SerializeField] private MicrogameAlt altGame;
         [SerializeField] private GameObject readyPanel;
         [SerializeField] private GameObject resultsPanel;
         [SerializeField] private GameObject playArea;
         [SerializeField] private TextMeshProUGUI timerText;
         [SerializeField] private TextMeshProUGUI resultText;
         [SerializeField, Min(1f)] private float durationSeconds = 10f;
+        public bool Paused { get; set; }
 
         private Phase currentPhase;
         private float remainingSeconds;
@@ -47,6 +49,14 @@ namespace MicrogameCourse.Framework
             if (currentPhase != Phase.Playing) return;
             remainingSeconds = MathF.Max(0F, remainingSeconds - Time.deltaTime);
             ShowTime();
+            if (Paused)
+            {
+                Time.timeScale = 0f;
+            }
+            else
+            {
+                Time.timeScale = 1f;
+            }
             if (remainingSeconds <= 0f) Finish(false);
         }
 
