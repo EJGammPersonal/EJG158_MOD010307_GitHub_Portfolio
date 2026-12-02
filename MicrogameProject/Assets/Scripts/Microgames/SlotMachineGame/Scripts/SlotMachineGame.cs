@@ -24,7 +24,6 @@ public class SlotMachineGame : MicrogameBehaviour
     public override void Begin(MicrogameSession session)
         {
             base.Begin(session);
-            
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
             SwitchDown.GameOn();

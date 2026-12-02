@@ -18,19 +18,31 @@ public class SlotMachine2 : MonoBehaviour
     public int SlotValue; 
     public int SlotSpinCount;
     public GameObject Cherry;
+    public GameObject CylinderCherry;
     public GameObject Melon;
+    public GameObject CylinderMelon;
     public GameObject Lemon;
+    public GameObject CylinderLemon;
     public GameObject Heart;
+    public GameObject CylinderHeart;
     public GameObject Bar;
+    public GameObject CylinderBar;
     public GameObject BarBar;
+    public GameObject CylinderBarBar;
     public GameObject BarBarBar;
+    public GameObject CylinderBarBarBar;
     public GameObject Cleat;
+    public GameObject CylinderCleat;
     public GameObject Bell;
+    public GameObject CylinderBell;
     public GameObject Clover;
+    public GameObject CylinderClover;
     public GameObject Sevens;
+    public GameObject CylinderSevens;
     public GameObject SlotCylinder;
     public bool Switch = false;
     public Transform slotLocation;
+    public Transform CylinderLocation;
     private GameObject currentResult;
     
     [SerializeField] private GameObject[] SlotSprites;
@@ -136,6 +148,51 @@ public class SlotMachine2 : MonoBehaviour
         Switch = false;
         SlotCylinder.SetActive(true);
         Destroy(currentResult);
+    }
+
+    public void SpinBasedPull()
+    {
+        if(SlotCylinder.transform.rotation.z >= 0 && SlotCylinder.transform.rotation.z <= 36)
+        {
+            Instantiate(CylinderBar, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 36 && SlotCylinder.transform.rotation.z <= 72)
+        {
+            Instantiate(CylinderSevens, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 72 && SlotCylinder.transform.rotation.z <= 108)
+        {
+            Instantiate(CylinderLemon, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 108 && SlotCylinder.transform.rotation.z <= 144)
+        {
+            Instantiate(CylinderHeart, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 144 && SlotCylinder.transform.rotation.z <= 180)
+        {
+            Instantiate(CylinderClover, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 180 && SlotCylinder.transform.rotation.z <= 216)
+        {
+            Instantiate(CylinderCleat, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 216 && SlotCylinder.transform.rotation.z <= 252)
+        {
+            Instantiate(CylinderCherry, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 252 && SlotCylinder.transform.rotation.z <= 288)
+        {
+            Instantiate(CylinderBell, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 288 && SlotCylinder.transform.rotation.z <= 324)
+        {
+            Instantiate(CylinderBarBarBar, CylinderLocation.position, Quaternion.identity);
+        }
+        else if(SlotCylinder.transform.rotation.z >= 324 && SlotCylinder.transform.rotation.z <= 360)
+        {
+            Instantiate(CylinderBarBar, CylinderLocation.position, Quaternion.identity);
+        }
+         
     }
    
 }
