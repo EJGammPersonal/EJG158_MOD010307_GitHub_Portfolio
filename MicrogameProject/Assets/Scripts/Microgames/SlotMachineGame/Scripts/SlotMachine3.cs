@@ -167,6 +167,7 @@ public class SlotMachine3 : MonoBehaviour
         Switch = false;
         SlotCylinder.SetActive(true);
         Destroy(currentResult);
+        Destroy(GameObject.FindWithTag("resultCylinder"));
     }
 
      public void SpinBasedPull()
