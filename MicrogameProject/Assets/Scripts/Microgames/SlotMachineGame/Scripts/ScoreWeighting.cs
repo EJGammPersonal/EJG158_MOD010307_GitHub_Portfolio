@@ -78,5 +78,6 @@ public class ScoreWeighting : MonoBehaviour
     public void ScoreUpdate()
     {
          Scoretext.text = "Score: " + ResultScore;
+         
     }
 }

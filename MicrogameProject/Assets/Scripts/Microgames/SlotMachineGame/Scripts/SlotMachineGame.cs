@@ -13,20 +13,22 @@ public class SlotMachineGame : MicrogameBehaviour
     
     [SerializeField] private TextMeshProUGUI progressText;
     [SerializeField] private TextMeshProUGUI highscoreText;
-    public int pointsRemaining = 5;
+    public int pointsRemaining;
     public int pointsLeft;
     public int HighScore;
     public SwitchDown SwitchDown;
+    public ScoreWeighting scoreWeighting;
 
     public SlotMachine SlotMachine;
 
     public override void Begin(MicrogameSession session)
         {
             base.Begin(session);
+            
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
             SwitchDown.GameOn();
-            HighScore = Random.Range(0, 10000);
+            HighScore = Random.Range(0, 100);
             UpdateProgress();
             Debug.Log("MicrogameBehaviourStarted");
             
@@ -34,19 +36,35 @@ public class SlotMachineGame : MicrogameBehaviour
 
     public void tokensLeft()
         {
-            if (!isRunning) return;
+            // if (!isRunning) return;
 
-            pointsLeft--;
-            UpdateProgress();
+            // pointsLeft--;
+            // UpdateProgress();
 
-            if (pointsLeft <= 0)
-            Win();
+            // if (pointsLeft >= HighScore)
+            // {
+            //     Win();
+            // }
+
         }
         
     public void UpdateProgress()
         {
+            pointsRemaining = HighScore;
             highscoreText.text = $"HIGHSCORE:{HighScore}";
             progressText.text = $"SCORE: {pointsLeft}";
+        }
+
+    public void Update()
+        {
+            pointsLeft = scoreWeighting.ResultScore;
+            if (!isRunning) return;
+            UpdateProgress();
+
+            if (pointsLeft >= HighScore)
+            {
+                Win();
+            }
         }
 
 }

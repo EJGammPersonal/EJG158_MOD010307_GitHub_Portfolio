@@ -76,7 +76,6 @@ public class SwitchDown : MonoBehaviour
         Debug.Log("Pull1FunctionCalled");
         yield return new WaitForSeconds(0.5f);
         slotWheels.CylinderOne.transform.Rotate(0, 0, 0 * Time.deltaTime);
-        yield return new WaitForSeconds(0.5f);
         SlotMachine.SwitchUsed();
         state = SwitchPulls.Transition;
         StartCoroutine(Transition());
@@ -98,7 +97,6 @@ public class SwitchDown : MonoBehaviour
     {
         yield return new WaitForSeconds(0.5f);
         slotWheels.CylinderTwo.transform.Rotate(0, 0, 0 * Time.deltaTime);
-        yield return new WaitForSeconds(0.5f);
         SlotMachine2.SwitchUsed();      
         state = SwitchPulls.Transition;
         StartCoroutine(Transition());
@@ -119,8 +117,9 @@ public class SwitchDown : MonoBehaviour
     {
         yield return new WaitForSeconds(0.5f);
         slotWheels.CylinderThree.transform.Rotate(0, 0, 0 * Time.deltaTime);
-        yield return new WaitForSeconds(0.5f);
         SlotMachine3.SwitchUsed();
+        scoreWeighting.CheckLine();
+        scoreWeighting.ScoreUpdate();
         state = SwitchPulls.Transition;
         StartCoroutine(Transition());
     }
@@ -130,16 +129,19 @@ public class SwitchDown : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         if (pullCount == 0)
         {
+            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
             state = SwitchPulls.Pull1;
             PullSwitch();
         }
         else if (pullCount == 1)
         {
+            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
             state = SwitchPulls.Pull2;
             PullSwitch();
         }
         else if (pullCount == 2)
         {
+            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
             state = SwitchPulls.Pull3;
             PullSwitch();
         }
@@ -148,16 +150,17 @@ public class SwitchDown : MonoBehaviour
             state = SwitchPulls.ResetPulls;
             StartCoroutine(ResetPulls());
         }
+    }
 
     IEnumerator ResetPulls()
-        {
-            yield return new WaitForSeconds(0.5f);
-            SlotMachine.Reset();
-            SlotMachine2.Reset();
-            SlotMachine3.Reset();
-            pullCount = 0;
-            state = SwitchPulls.Waiting;
-        }
+    {
+        yield return new WaitForSeconds(0.5f);
+        SlotMachine.Reset();
+        SlotMachine2.Reset();
+        SlotMachine3.Reset();
+        pullCount = 0;
+        state = SwitchPulls.Waiting;
+        StartCoroutine(Transition());
     }
     //     if (Keyboard.current.spaceKey.isPressed == true && PulledSwitch == false)
     //     {
