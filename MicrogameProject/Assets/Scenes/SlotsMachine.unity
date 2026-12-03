@@ -772,6 +772,7 @@ MonoBehaviour:
   Switch: 0
   FairPlay: 0
   slotLocation: {fileID: 230588017}
+  slotRotation: 0
   SlotSprites: []
   weightedChance: 0f0000000f0000000f0000000f0000000f0000000a0000000500000005000000020000000200000001000000
 --- !u!1 &321217440
@@ -2301,7 +2302,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1059544260}
         m_TargetAssemblyTypeName: MicrogameCourse.Framework.SceneNavigator, Assembly-CSharp
-        m_MethodName: OpenRC
+        m_MethodName: OpenSlots
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3034,6 +3035,7 @@ MonoBehaviour:
   Switch: 0
   slotLocation: {fileID: 1481323751}
   CylinderLocation: {fileID: 3103589456164437768}
+  slotRotation: 0
   FairPlay: 0
   SlotSprites: []
   weightedChance: 0f0000000f0000000f0000000f0000000f0000000a0000000500000005000000020000000200000001000000

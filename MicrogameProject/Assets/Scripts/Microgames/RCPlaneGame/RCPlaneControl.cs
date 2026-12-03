@@ -171,7 +171,7 @@ public class RCPlaneControl : MicrogameBehaviour
 
         if (RingCollision.gameObject.CompareTag("High"))
         {
-            Debug.Log("Collision Happened, Points Should be scored");
+                Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 5;
             rCPlaneGame.RingsCollected();

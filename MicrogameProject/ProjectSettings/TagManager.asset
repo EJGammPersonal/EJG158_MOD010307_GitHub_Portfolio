@@ -16,6 +16,7 @@ TagManager:
   - Triple
   - Jumbo
   - Legendary
+  - resultCylinder
   layers:
   - Default
   - TransparentFX
