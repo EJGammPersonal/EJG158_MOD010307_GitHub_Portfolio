@@ -124,14 +124,20 @@ public class RussianRouletteControl : MonoBehaviour
         yield return new WaitForSeconds(2f);
         if (JimothyAction <= 3)
         {
+            GameMaster.text = "Jimothy Takes his turn";
+            yield return new WaitForSeconds(2f);
             PullJimothy();
         }
         if (JimothyAction == 4)
-        {
+        {   
+            GameMaster.text = "Jimothy Aims for you!";
+            yield return new WaitForSeconds(2f);
             ShootPlayer();
         }
         if (JimothyAction == 5)
-        {
+        {   
+            GameMaster.text = "Jimothy Spins the barrel";
+            yield return new WaitForSeconds(2f);
             JSpinning();
         }
         // state = RevolverState.PlayerTurn;
