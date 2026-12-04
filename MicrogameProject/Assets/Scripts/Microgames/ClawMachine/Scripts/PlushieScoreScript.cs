@@ -4,7 +4,7 @@ using UnityEngine;
 public class PlushieScoreScript : MonoBehaviour
 {
     public ClawMachineGame clawMachineGame;
-    public void OnCollisionEnter(Collision plushieCollision)
+    public void OnTriggerEnter(Collider plushieCollision)
     {   
         
         if (plushieCollision.gameObject.CompareTag("Fox"))

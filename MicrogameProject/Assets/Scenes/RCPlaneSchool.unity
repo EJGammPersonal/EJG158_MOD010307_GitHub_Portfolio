@@ -3204,6 +3204,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MicrogameCourse.Framework.MicrogameSession
   game: {fileID: 2119403174}
+  altGame: {fileID: 0}
   readyPanel: {fileID: 1534880369}
   resultsPanel: {fileID: 1828780949}
   playArea: {fileID: 1960534413}
@@ -6255,6 +6256,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1960534414}
     m_Modifications:
+    - target: {fileID: 1190892127667515633, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 23ef15de425a875449664d9c215fdeeb, type: 2}
     - target: {fileID: 2491415259876587960, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: m_Name
       value: RCPlane
@@ -6311,6 +6316,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4020628320974724837, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 23ef15de425a875449664d9c215fdeeb, type: 2}
     - target: {fileID: 4136324972760996290, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: thrustSlider
       value: 
@@ -6390,11 +6399,11 @@ PrefabInstance:
     - target: {fileID: 6612680832228835959, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 23ef15de425a875449664d9c215fdeeb, type: 2}
+      objectReference: {fileID: 2100000, guid: 21cfae2d30f193e42a0b26c356cdcb69, type: 2}
     - target: {fileID: 7324997857195678611, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d144a524235408e45839cf02f2e6be47, type: 2}
+      objectReference: {fileID: 2100000, guid: 2b2e5f1f8850d4344bfa675ad4fc3ce0, type: 2}
     - target: {fileID: 7758529663824692462, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.62
