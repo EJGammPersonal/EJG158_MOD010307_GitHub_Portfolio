@@ -20,6 +20,11 @@ namespace MicrogameCourse.Framework
 
         private Phase currentPhase;
         private float remainingSeconds;
+
+        public static float Tickdown(float remainingSeconds, float deltaTime)
+        {
+            return MathF.Max(0f, remainingSeconds - deltaTime);
+        }
         private void Awake()
         {
             currentPhase = Phase.Ready;
@@ -47,7 +52,7 @@ namespace MicrogameCourse.Framework
         private void Update()
         {
             if (currentPhase != Phase.Playing) return;
-            remainingSeconds = MathF.Max(0F, remainingSeconds - Time.deltaTime);
+            remainingSeconds = Tickdown(remainingSeconds, Time.deltaTime);
             ShowTime();
             if (Paused)
             {

@@ -15,8 +15,9 @@ public class ClawControl3D : MonoBehaviour
     public Rigidbody rb;
     public bool GameOn;
     public bool clawActive;
-    public bool canAscend;
+    public bool canAscend = true;
     public bool canDescend = true;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     // Update is called once per frame
@@ -41,9 +42,13 @@ public class ClawControl3D : MonoBehaviour
         {
          MoveRight();
         }
-         if ((keyboard != null && keyboard.mKey.isPressed && canDescend == true) || (descendButton != null && descendButton.buttonPressed && canDescend == true))
+         if ((keyboard != null && keyboard.qKey.isPressed && canDescend == true) || (descendButton != null && descendButton.buttonPressed && canDescend == true))
         {
          Descend();
+        }
+        if ((keyboard != null && keyboard.eKey.isPressed && canAscend == true) || (grabButton != null && grabButton.buttonPressed && canAscend == true))
+        {
+            Ascend();
         }
 
          else
@@ -51,12 +56,12 @@ public class ClawControl3D : MonoBehaviour
             rb.linearVelocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
         }
-        if ((keyboard != null && keyboard.uKey.isPressed && canAscend == true) || (grabButton != null && grabButton.buttonPressed && canAscend == true))
-        {
-            Ascend();
-        }
     }
 
+    public void OnTriggerEnter(Collider maxDown)
+    {
+        
+    }
 
     public void MoveUp()
     {
@@ -65,7 +70,7 @@ public class ClawControl3D : MonoBehaviour
     
     public void MoveDown()
     {
-        rb.AddRelativeForce(0,0,-2);
+        rb.AddRelativeForce(0,0,-20);
     }
 
     public void MoveLeft()
@@ -80,15 +85,11 @@ public class ClawControl3D : MonoBehaviour
 
     public void Descend()
     {
-        rb.AddRelativeForce(0,-20,0);
-        canAscend = true;
-        canDescend = false;
+        rb.AddRelativeForce(0,-15,0);
     }
 
     public void Ascend()
     {
-        rb.AddRelativeForce(0,20,0);
-        canAscend = false;
-        canDescend = true;
+        rb.AddRelativeForce(0,5,0);
     }
 }

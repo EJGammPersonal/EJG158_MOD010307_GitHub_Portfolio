@@ -118,16 +118,17 @@ public class RCPlaneControl : MicrogameBehaviour
             rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxSpeed);
             //FixedUpdate();
         }
+    }
 
-        // void FixedUpdate()
-        // {
-        //     tilt = Input.acceleration.x * 90;
-        //     tiltvertical = Input.acceleration.y * 90;
-        //     transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
-        //     transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
-        //     Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
-        //     rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
-        // }
+        public void FixedUpdate()
+        {
+            tilt = Input.acceleration.x * 90;
+            tiltvertical = Input.acceleration.y * 90;
+            transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
+            transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
+            Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
+            rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
+        
 
        // {
        //     transform.Rotate(new Vector3(-0.5f, 0, 0));
