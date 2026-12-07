@@ -6,7 +6,7 @@ public class RevolverMovement : MonoBehaviour
 
     public void Reset()
     {
-        Revolver.transform.position = new Vector3(0,0,0);
+        Revolver.transform.position = new Vector3(0,1,-2);
         Revolver.transform.rotation = Quaternion.Euler(90, 0, 0);
     }
 
@@ -18,12 +18,14 @@ public class RevolverMovement : MonoBehaviour
 
     public void PlayerPickup()
     {
-        
+        Revolver.transform.position = new Vector3(0, 1, 2);
+        Revolver.transform.rotation = Quaternion.Euler(90, 0, 0);
     }
 
     public void PlayerSpin()
     {
-        
+        Revolver.transform.position = new Vector3(0, 2, -2);
+        Revolver.transform.rotation = Quaternion.Euler(0, 0, 30);
     }
 
     public void JimothySpin()
@@ -44,10 +46,7 @@ public class RevolverMovement : MonoBehaviour
     }
     public void PShootJimothy()
     {
-        
-    }
-    void Update()
-    {
-        
+        Revolver.transform.position = new Vector3(0, 2, 1);
+        Revolver.transform.rotation = Quaternion.Euler(0,-90,0);
     }
 }
