@@ -12,7 +12,7 @@ public class RussianRouletteGame : MicrogameBehaviour
     [SerializeField] private RectTransform playArea;
     
     [SerializeField] private TextMeshProUGUI progressText;
-    public int pointsRemaining = 5;
+    public int pointsRemaining = 1;
     public int pointsLeft;
 
     public RussianRouletteControl RouletteControl;
@@ -21,27 +21,25 @@ public class RussianRouletteGame : MicrogameBehaviour
         {
             base.Begin(session);
             pointsLeft = pointsRemaining;
-            RouletteControl.GameStart();
-            UpdateProgress();
-            
+            RouletteControl.GameStart();   
         }
 
-    public void tokensLeft()
+    public void WinGame()
         {
             if (!isRunning) return;
 
             pointsLeft--;
-            UpdateProgress();
 
             if (pointsLeft <= 0)
             Win();
         }
-        
-    public void UpdateProgress()
-        {
-            
-            progressText.text = $"Points Left: {pointsLeft}";
-        }
 
-}
+    public void LoseGame()
+        {
+            if (!isRunning) return;
+
+            pointsLeft --;
+            Lose();
+        }      
+    }
 }
