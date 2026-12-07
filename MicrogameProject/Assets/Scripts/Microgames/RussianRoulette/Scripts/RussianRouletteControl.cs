@@ -168,7 +168,6 @@ public class RussianRouletteControl : MonoBehaviour
         // state = RevolverState.PlayerTurn;
         // StartCoroutine(PlayerTurn());
     }
-
     IEnumerator PlayerDeath()
     {
         GameMaster.text = "Looks like I win again. Better luck Next time";
@@ -191,10 +190,17 @@ public class RussianRouletteControl : MonoBehaviour
         }
         else if (state == RevolverState.PlayerTurn)
         {
-            if(TurnCount == BulletChamber)
+           StartCoroutine(PullSelfEnum());
+        }
+    }
+
+    IEnumerator PullSelfEnum()
+    {
+        if(TurnCount == BulletChamber)
             {
                 playerHandScripts.PSelf();
                 revolverMovement.PSelf();
+                yield return new WaitForSeconds(2f);
                 StartCoroutine(PlayerDeath());
                 state = RevolverState.Dead;
             }
@@ -202,12 +208,27 @@ public class RussianRouletteControl : MonoBehaviour
             {
                 playerHandScripts.PSelf();
                 revolverMovement.PSelf();
+                yield return new WaitForSeconds(2f);
                 GameMaster.text = "CLICK! You're safe";
                 PPoints += 1;
                 state = RevolverState.JimothyTurn;
                 StartCoroutine(JimothyTurn());
             }
-        }
+    }
+
+    IEnumerator PSpinningEnum()
+    {
+            BulletChamber = Random.Range(1, 6);
+            playerHandScripts.PSpin();
+            revolverMovement.PlayerSpin();
+            yield return new WaitForSeconds (2f);
+            playerHandScripts.PSpin2();
+            PPoints -= 1;
+            TurnCount = 0;
+            GameMaster.text = "You spin the barrel, the bullet is now somewhere else";
+            yield return new WaitForSeconds (2f);
+            state = RevolverState.JimothyTurn;
+            StartCoroutine(JimothyTurn());
     }
 
     public void PSpinning()
@@ -218,36 +239,35 @@ public class RussianRouletteControl : MonoBehaviour
         }
         else if(state == RevolverState.PlayerTurn)
         {
-            BulletChamber = Random.Range(1, 6);
-            playerHandScripts.PSpin();
-            revolverMovement.PlayerSpin();
-            PPoints -= 1;
-            TurnCount = 0;
-            GameMaster.text = "You spin the barrel, the bullet is now somewhere else";
-            state = RevolverState.JimothyTurn;
-            StartCoroutine(JimothyTurn());
+           StartCoroutine(PSpinningEnum());
         }
     }
     
-    public void ShootJimothy()
+    IEnumerator ShootJimEnum()
     {
-        if (state == RevolverState.PlayerTurn && BulletChamber == TurnCount)
-        {
-            if (TurnCount == BulletChamber)
+        if (TurnCount == BulletChamber)
             {   
                 playerHandScripts.PShootJimothy();
                 revolverMovement.PShootJimothy();
+                yield return new WaitForSeconds(2f);
                 StartCoroutine(JimothyDeath());
             }
             else
             {
                 playerHandScripts.PShootJimothy();
                 revolverMovement.PShootJimothy();
+                yield return new WaitForSeconds(2f);
                 GameMaster.text = "Nothing happens when you pull";
                 PPoints -= 1;
                 state = RevolverState.JimothyTurn;
                 StartCoroutine(JimothyTurn());
             }
+    }
+    public void ShootJimothy()
+    {
+        if (state == RevolverState.PlayerTurn && BulletChamber == TurnCount)
+        {
+            StartCoroutine(ShootJimEnum());
         }
         
     }
