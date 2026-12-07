@@ -258,12 +258,15 @@ public class RussianRouletteControl : MonoBehaviour
         {
             if(TurnCount == BulletChamber)
             {
-                JimothyHandScript.shootJimothy();
+                jimothyHandScript.shootJimothy();
+                revolverMovement.JimothyShoot();
                 StartCoroutine(JimothyDeath());
                 state = RevolverState.Victory;
             }
             else if(TurnCount != BulletChamber)
             {
+                jimothyHandScript.shootJimothy();
+                revolverMovement.JimothyShoot();
                 GameMaster.text = "CLICK! Your turn...";
                 StartCoroutine(PlayerTurn());
                 state = RevolverState.PlayerTurn;
@@ -279,9 +282,11 @@ public class RussianRouletteControl : MonoBehaviour
         }
         else if(state == RevolverState.JimothyTurn)
         {
+            jimothyHandScript.spin();
+            revolverMovement.JimothySpin();
             BulletChamber = Random.Range(1, 6);
             TurnCount = 0;
-
+            jimothyHandScript.spin2();
             GameMaster.text = "Jimothy spins the barrel, the bullet is now somewhere else";
             state = RevolverState.PlayerTurn;
             StartCoroutine(PlayerTurn());
@@ -293,7 +298,7 @@ public class RussianRouletteControl : MonoBehaviour
         if (state == RevolverState.JimothyTurn && BulletChamber == TurnCount)
         {
                     StartCoroutine(PlayerDeath());
-         }   
+        }   
         else
          {
                     GameMaster.text = "Jimothy tries to shoot you, But the Gun Clicks!";
