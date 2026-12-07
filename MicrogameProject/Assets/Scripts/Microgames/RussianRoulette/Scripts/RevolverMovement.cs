@@ -28,12 +28,14 @@ public class RevolverMovement : MonoBehaviour
 
     public void JimothySpin()
     {
-        
+        Revolver.transform.position = new Vector3(0, 2, 2);
+        Revolver.transform.rotation = Quaternion.Euler(0, 0, 30);
     }
 
     public void JimothyShoot()
     {
-        
+        Revolver.transform.position = new Vector3(-7, 3, 8);
+        Revolver.transform.rotation = Quaternion.Euler(0, 0, 20);
     }
     public void JShootPlayer()
     {

@@ -26,17 +26,24 @@ public class JimothyHandRight : MonoBehaviour
 
     public void shootJimothy()
     {
-        
+        RightHand.transform.position = new Vector3(-8, 3, 8);
     }
 
     public void spin()
     {
-        
+        RightHand.transform.position = new Vector3(-1, 2, 2);
+        LeftHand.transform.position = new Vector3(0, 3, 2);
+    }
+
+    public void spin2()
+    {
+        LeftHand.transform.position = new Vector3(0, 1, 2);
     }
 
     public void Reset()
     {
-        
+        RightHand.transform.position = new Vector3(-4, 2, 4);
+        LeftHand.transform.position = new Vector3(4, 2, 4);
     }
 
     void Update()

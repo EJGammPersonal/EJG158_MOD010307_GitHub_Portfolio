@@ -37,6 +37,8 @@ public class RussianRouletteControl : MonoBehaviour
     public RussianRouletteGame russianRouletteGame;
     public TextMeshProUGUI PlayersPoints;
     public TextMeshProUGUI TurnCounter;
+    public JimothyHandRight movementScripts;
+    public RevolverMovement revolverMovement;
     public void GameStart()
     {
         GameOn = true;
@@ -252,6 +254,7 @@ public class RussianRouletteControl : MonoBehaviour
         {
             BulletChamber = Random.Range(1, 6);
             TurnCount = 0;
+
             GameMaster.text = "Jimothy spins the barrel, the bullet is now somewhere else";
             state = RevolverState.PlayerTurn;
             StartCoroutine(PlayerTurn());
