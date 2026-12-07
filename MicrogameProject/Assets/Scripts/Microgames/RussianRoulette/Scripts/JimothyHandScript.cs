@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class JimothyHandRight : MonoBehaviour
+public class JimothyHandScript : MonoBehaviour
 {
    public GameObject RightHand;
    public GameObject LeftHand;
