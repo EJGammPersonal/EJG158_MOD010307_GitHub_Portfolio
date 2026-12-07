@@ -29,5 +29,10 @@ public void PShootJimothy()
     {
         LeftHand.transform.position = new Vector3(0, 2, 0);
     }
+public void Reset()
+    {
+        LeftHand.transform.position = new Vector3(-4, 2, -4);
+        RightHand.transform.position = new Vector3(4, 2, -4);
+    }
 
 }

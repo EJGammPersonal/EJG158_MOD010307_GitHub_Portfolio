@@ -49,4 +49,10 @@ public class RevolverMovement : MonoBehaviour
         Revolver.transform.position = new Vector3(0, 2, 1);
         Revolver.transform.rotation = Quaternion.Euler(0,-90,0);
     }
+
+    public void PSelf()
+    {
+        Revolver.transform.position = new Vector3(0, 2, -4);
+        Revolver.transform.rotation = Quaternion.Euler(0, 90, 0);
+    }
 }
