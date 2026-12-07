@@ -7,42 +7,45 @@ using UnityEngine.UI;
 namespace MicrogameCourse.Microgames
 {
 
-public sealed class RCPlaneGame : MicrogameBehaviour
+public class RCPlaneGame : MicrogameBehaviour
 {
     [SerializeField] private RectTransform playArea;
-    [SerializeField] private GameObject Ring;
+    public GameObject RingLow;
+    public GameObject RingMid;
+    public GameObject RingHigh;
     [SerializeField] private TextMeshProUGUI progressText;
-    [SerializeField, Min (1)] private int ringsRemaining = 5;
+    public int pointsRemaining = 5;
 
     public RCPlaneControl rCPlaneControl;
+    public RingSpawnScript ringSpawnScript;
 
-    private int ringsLeft;
+    public int pointsLeft;
 
     public override void Begin(MicrogameSession session)
         {
             base.Begin(session);
-            ringsLeft = ringsRemaining;
+            pointsLeft = pointsRemaining;
             rCPlaneControl.GameOn = true;
             UpdateProgress();
             
         }
 
-    public void ringsCollected()
+    public void RingsCollected()
         {
             if (!isRunning) return;
 
-            ringsLeft--;
+            pointsLeft--;
             UpdateProgress();
 
-            if (ringsLeft == 0)
+            if (pointsLeft <= 0)
             Win();
         }
         
-    private void UpdateProgress()
+    public void UpdateProgress()
         {
-            progressText.text = $"Rings Left: {ringsLeft}";
+            
+            progressText.text = $"Points Left: {pointsLeft}";
         }
-    
 
 }
 }
