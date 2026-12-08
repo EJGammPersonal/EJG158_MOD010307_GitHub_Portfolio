@@ -5,6 +5,8 @@ using MicrogameCourse.Framework;
 using System;
 using MicrogameCourse.Microgames;
 using System.Collections;
+using UnityEngine.UIElements;
+using Unity.VisualScripting;
 public class SwitchDown : MonoBehaviour
 {
     public GameObject SlotOne;
@@ -129,19 +131,19 @@ public class SwitchDown : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         if (pullCount == 0)
         {
-            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
+            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Input.GetMouseButtonDown(0));
             state = SwitchPulls.Pull1;
             PullSwitch();
         }
         else if (pullCount == 1)
         {
-            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
+            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Input.GetMouseButtonDown(0));
             state = SwitchPulls.Pull2;
             PullSwitch();
         }
         else if (pullCount == 2)
         {
-            yield return new WaitUntil(() => Keyboard.current != null && Keyboard.current.spaceKey.isPressed);
+            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || (Mouse.current != null && Mouse.current.leftButton.isPressed));
             state = SwitchPulls.Pull3;
             PullSwitch();
         }

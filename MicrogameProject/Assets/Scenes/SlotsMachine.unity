@@ -466,7 +466,7 @@ MonoBehaviour:
   playArea: {fileID: 1564665008}
   timerText: {fileID: 1019296069}
   resultText: {fileID: 1333031690}
-  durationSeconds: 5000
+  durationSeconds: 60
 --- !u!4 &231952048
 Transform:
   m_ObjectHideFlags: 0
@@ -2873,7 +2873,7 @@ Transform:
   m_GameObject: {fileID: 1347764073}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.57000005, y: -6.23, z: 17.79}
+  m_LocalPosition: {x: 0.57000005, y: 5.1, z: 17.79}
   m_LocalScale: {x: 79.2, y: 36.07, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
