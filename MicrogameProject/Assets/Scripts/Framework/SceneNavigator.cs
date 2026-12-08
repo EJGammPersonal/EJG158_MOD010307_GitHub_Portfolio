@@ -8,18 +8,37 @@ namespace MicrogameCourse.Framework
     public sealed class SceneNavigator : MonoBehaviour
     {
         private const string MenuScene = "MainMenu";
-        private const string PracticeScene = "PracticeTap";
+        private const string RCPlaneSchool = "RCPlaneSchool";
+        private const string ClawMachine = "ClawMachine";
+        private const string SlotsMachine = "SlotMachine";
+        private const string RussianRoulette = "Russian Roulette";
         private bool isLoading;
 
-        public void OpenPractice()
+        public void OpenRC()
         {
-            Load(PracticeScene);
+            Load(RCPlaneSchool);
+        }
+
+        public void OpenClaw()
+        {
+            Load(ClawMachine);
+        }
+        public void OpenSlots()
+        {
+            Load(SlotsMachine);
+        }
+
+        public void OpenRoulette()
+        {
+            Load(RussianRoulette);
         }
 
         public void OpenMenu()
         {
             Load(MenuScene);
         }
+
+
 
         public void Replay()
         {

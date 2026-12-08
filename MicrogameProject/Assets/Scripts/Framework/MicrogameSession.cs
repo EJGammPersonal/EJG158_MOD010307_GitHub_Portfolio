@@ -63,7 +63,7 @@ namespace MicrogameCourse.Framework
 
         private void ShowTime()
         {
-            timerText.text = $"Time : (remainingSeconds: 0.0)";
+            timerText.text = $"Time : {remainingSeconds}";
         }
     }
 }

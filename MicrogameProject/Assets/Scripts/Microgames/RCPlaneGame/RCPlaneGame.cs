@@ -14,7 +14,8 @@ public class RCPlaneGame : MicrogameBehaviour
     public GameObject RingMid;
     public GameObject RingHigh;
     [SerializeField] private TextMeshProUGUI progressText;
-    public int pointsRemaining = 5;
+    
+    public int pointsRemaining = 10;
 
     public RCPlaneControl rCPlaneControl;
     public RingSpawnScript ringSpawnScript;
@@ -38,14 +39,24 @@ public class RCPlaneGame : MicrogameBehaviour
             UpdateProgress();
 
             if (pointsLeft <= 0)
-            Win();
+            {
+                Win();
+            }
         }
         
     public void UpdateProgress()
-        {
-            
+        { 
             progressText.text = $"Points Left: {pointsLeft}";
         }
 
-}
+        public void Update()
+        {
+            pointsLeft = pointsRemaining;
+            progressText.text = $"Points Remaining: {pointsLeft}"; 
+        }
+
+
+    }
+
+    
 }

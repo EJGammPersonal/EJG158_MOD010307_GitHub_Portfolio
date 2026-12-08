@@ -10,6 +10,7 @@ namespace MicrogameCourse.Microgames
 public class ClawMachineGame : MicrogameBehaviour
 {
     [SerializeField] private RectTransform playArea;
+    public GameObject ClawButtons;
     public GameObject PlushieSingle;
     public GameObject PlushiePair;
     public GameObject PlushieTriple;
@@ -20,6 +21,7 @@ public class ClawMachineGame : MicrogameBehaviour
 
     public ClawControl clawControl;
     public PlushieSpawner plushieSpawner;
+    
 
     public int pointsLeft;
 
@@ -29,11 +31,12 @@ public class ClawMachineGame : MicrogameBehaviour
             pointsLeft = pointsRemaining;
             clawControl.GameOn = true;
             plushieSpawner.GameOn = true;
+            ClawButtons.SetActive(true);
             UpdateProgress();
             
         }
 
-    public void RingsCollected()
+    public void tokensLeft()
         {
             if (!isRunning) return;
 
