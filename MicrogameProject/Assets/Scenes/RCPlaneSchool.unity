@@ -3207,6 +3207,11 @@ MonoBehaviour:
   HighscoreClaw: 0
   HighscoreSlot: 0
   HighscoreRussian: 0
+  RussianStreak: 0
+  currentRC: 0
+  currentClaw: 0
+  currentSlot: 0
+  currentRussian: 0
   RCHigh: {fileID: 0}
   ClawHigh: {fileID: 0}
   SlotHigh: {fileID: 0}
@@ -3262,7 +3267,7 @@ MonoBehaviour:
   playArea: {fileID: 1960534413}
   timerText: {fileID: 484603055}
   resultText: {fileID: 1954793342}
-  durationSeconds: 30
+  durationSeconds: 45
 --- !u!4 &1359584570
 Transform:
   m_ObjectHideFlags: 0
@@ -6403,7 +6408,7 @@ PrefabInstance:
       objectReference: {fileID: 1181218368}
     - target: {fileID: 5135224616986361173, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: turnSpeed
-      value: 0.05
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 5135224616986361173, guid: 29f45d9a38eab374d835850eb5b88599, type: 3}
       propertyPath: downButton

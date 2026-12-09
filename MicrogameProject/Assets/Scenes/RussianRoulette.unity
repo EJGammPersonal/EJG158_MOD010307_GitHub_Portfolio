@@ -545,7 +545,9 @@ MonoBehaviour:
   pointsLeft: 1
   gameUI: {fileID: 1057699914}
   GameSpace: {fileID: 1463517446}
+  Streak: 0
   RouletteControl: {fileID: 1992737737}
+  highscoresScript: {fileID: 0}
 --- !u!1 &494137217
 GameObject:
   m_ObjectHideFlags: 0
@@ -2542,6 +2544,11 @@ MonoBehaviour:
   HighscoreClaw: 0
   HighscoreSlot: 0
   HighscoreRussian: 0
+  RussianStreak: 0
+  currentRC: 0
+  currentClaw: 0
+  currentSlot: 0
+  currentRussian: 0
   RCHigh: {fileID: 0}
   ClawHigh: {fileID: 0}
   SlotHigh: {fileID: 0}
@@ -4384,7 +4391,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 6.9}
+  m_AnchoredPosition: {x: 0, y: 181}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1768032956
@@ -5084,6 +5091,7 @@ MonoBehaviour:
   jimothyHandScript: {fileID: 1463517453}
   playerHandScripts: {fileID: 1463517452}
   revolverMovement: {fileID: 1463517451}
+  Streak: 0
 --- !u!4 &1992737738 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3156553722590625389, guid: d45928596674a134fac20732268d4afe, type: 3}

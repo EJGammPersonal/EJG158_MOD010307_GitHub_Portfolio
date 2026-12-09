@@ -44,7 +44,7 @@ public class RCPlaneControl : MicrogameBehaviour
         rb = GetComponent<Rigidbody>();
     }
 
-    public void Update()
+    public void FixedUpdate()
     {
        if (!GameOn) return;
        
@@ -56,7 +56,7 @@ public class RCPlaneControl : MicrogameBehaviour
             //liftPressed = true;
            // if (liftPressed == true)
             //{
-                rb.AddRelativeForce(0,2,0);
+                rb.AddRelativeForce(0,10,0);
             //}
             // rb.AddRelativeForce(0,2,0);
         }
@@ -118,28 +118,16 @@ public class RCPlaneControl : MicrogameBehaviour
             rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxSpeed);
             //FixedUpdate();
         }
-    }
+    
 
-        public void FixedUpdate()
-        {
-            tilt = Input.acceleration.x * 90;
-            tiltvertical = Input.acceleration.y * 90;
-            transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
-            transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
-            Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
-            rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
+       
         
-
-       // {
-       //     transform.Rotate(new Vector3(-0.5f, 0, 0));
-       // }
-		
-
-
-        // if (rb.linearVelocity.magnitude < topSpeed)
-        // {
-        //     rb.AddRelativeForce(new Vector3(0, 0, thrusterPower));
-        // }
+            // tilt = Input.acceleration.x * 90;
+            // tiltvertical = Input.acceleration.y * 90;
+            // transform.Rotate(Vector3.forward * tilt * Time.deltaTime);
+            // transform.Rotate(Vector3.left * tiltvertical * Time.deltaTime);
+            // Quaternion target = Quaternion.Euler(tiltvertical, 0, tilt);
+            // rb.MoveRotation(Quaternion.Lerp(rb.rotation, target, 1f * Time.deltaTime));
     }
 
     public void ValueChangeCheck()

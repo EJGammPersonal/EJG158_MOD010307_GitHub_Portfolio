@@ -24,7 +24,7 @@ public class ClawControl3D : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         var keyboard = Keyboard.current;
 
@@ -138,32 +138,32 @@ public class ClawControl3D : MonoBehaviour
 
     public void MoveUp()
     {
-        rb.AddRelativeForce(0,0,20);
+        rb.AddRelativeForce(0,0,80);
     }
     
     public void MoveDown()
     {
-        rb.AddRelativeForce(0,0,-20);
+        rb.AddRelativeForce(0,0,-80);
     }
 
     public void MoveLeft()
     {
-        rb.AddRelativeForce(-20,0,0);
+        rb.AddRelativeForce(-80,0,0);
     }
 
     public void MoveRight()
     {
-        rb.AddRelativeForce(20,0,0);
+        rb.AddRelativeForce(80,0,0);
     }
 
     public void Descend()
     {
-        rb.AddRelativeForce(0,-15,0);
+        rb.AddRelativeForce(0,-60,0);
     }
 
     public void Ascend()
     {
-        rb.AddRelativeForce(0,15,0);
+        rb.AddRelativeForce(0,60,0);
     }
 
     public void Breaks()

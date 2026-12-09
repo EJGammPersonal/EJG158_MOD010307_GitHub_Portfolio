@@ -140,7 +140,7 @@ public class RussianRouletteControl : MonoBehaviour
         GameMaster.text = "It's Jimothy's turn";
         coinControl.RedCoin();
         yield return new WaitForSeconds(2f);
-        if (JimothyAction <= 3)
+        if (JimothyAction <= 2)
         {
             jimothyHandScript.shootJimothy();
             revolverMovement.JimothyShoot();
@@ -148,7 +148,7 @@ public class RussianRouletteControl : MonoBehaviour
             yield return new WaitForSeconds(2f);
             PullJimothy();
         }
-        if (JimothyAction == 4)
+        if (JimothyAction == 3)
         {   
             jimothyHandScript.shootPlayer();
             revolverMovement.JShootPlayer();
@@ -156,7 +156,7 @@ public class RussianRouletteControl : MonoBehaviour
             yield return new WaitForSeconds(2f);
             ShootPlayer();
         }
-        if (JimothyAction == 5)
+        if (JimothyAction == 4)
         {   
             jimothyHandScript.spin();
             revolverMovement.JimothySpin();
@@ -234,13 +234,13 @@ public class RussianRouletteControl : MonoBehaviour
 
     public void PSpinning()
     {
+        if(state == RevolverState.PlayerTurn && PPoints >= 1)
+        {
+           StartCoroutine(PSpinningEnum());
+        }
         if (state != RevolverState.PlayerTurn || PPoints <= 1)
         {
             return;
-        }
-        else if(state == RevolverState.PlayerTurn && PPoints > 1)
-        {
-           StartCoroutine(PSpinningEnum());
         }
     }
     
@@ -267,6 +267,10 @@ public class RussianRouletteControl : MonoBehaviour
     public void ShootJimothy()
     {
         if (state == RevolverState.PlayerTurn && BulletChamber == TurnCount)
+        {
+            StartCoroutine(ShootJimEnum());
+        }
+        if (state == RevolverState.PlayerTurn && BulletChamber != TurnCount)
         {
             StartCoroutine(ShootJimEnum());
         }
