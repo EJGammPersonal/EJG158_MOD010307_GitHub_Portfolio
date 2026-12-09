@@ -165,9 +165,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 6513794}
   SpawnQuality: 0
   SpawnCount: 0
@@ -219,9 +219,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 10886584}
   SpawnQuality: 0
   SpawnCount: 0
@@ -273,9 +273,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 18589221}
   SpawnQuality: 0
   SpawnCount: 0
@@ -290,35 +290,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 33463511}
-  - component: {fileID: 33463510}
   m_Layer: 0
   m_Name: 3dPlayArea
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!65 &33463510
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 33463509}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_IsActive: 0
 --- !u!4 &33463511
 Transform:
   m_ObjectHideFlags: 0
@@ -387,9 +365,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 34112788}
   SpawnQuality: 0
   SpawnCount: 0
@@ -424,7 +402,7 @@ RectTransform:
   m_GameObject: {fileID: 41970021}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1144224836}
@@ -432,8 +410,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -949, y: 0}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -999, y: -86}
+  m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &41970023
 MonoBehaviour:
@@ -511,8 +489,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -624,9 +602,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 54034659}
   SpawnQuality: 0
   SpawnCount: 0
@@ -678,9 +656,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 54191340}
   SpawnQuality: 0
   SpawnCount: 0
@@ -879,9 +857,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 87486120}
   SpawnQuality: 0
   SpawnCount: 0
@@ -987,9 +965,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 107463036}
   SpawnQuality: 0
   SpawnCount: 0
@@ -1120,9 +1098,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 111212898}
   SpawnQuality: 0
   SpawnCount: 0
@@ -1174,9 +1152,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 123781934}
   SpawnQuality: 0
   SpawnCount: 0
@@ -1972,9 +1950,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 185079875}
   SpawnQuality: 0
   SpawnCount: 0
@@ -2026,9 +2004,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 190398529}
   SpawnQuality: 0
   SpawnCount: 0
@@ -2310,8 +2288,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -286, y: -2}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 339, y: -220}
+  m_SizeDelta: {x: 150, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &217490921
 MonoBehaviour:
@@ -2556,9 +2534,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 248556116}
   SpawnQuality: 0
   SpawnCount: 0
@@ -2610,9 +2588,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 266979728}
   SpawnQuality: 0
   SpawnCount: 0
@@ -2664,9 +2642,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 270300985}
   SpawnQuality: 0
   SpawnCount: 0
@@ -3001,9 +2979,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 339464829}
   SpawnQuality: 0
   SpawnCount: 0
@@ -3055,9 +3033,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 363890069}
   SpawnQuality: 0
   SpawnCount: 0
@@ -3109,9 +3087,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 377770689}
   SpawnQuality: 0
   SpawnCount: 0
@@ -3270,9 +3248,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 398491593}
   SpawnQuality: 0
   SpawnCount: 0
@@ -3415,6 +3393,59 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 403794993}
   m_CullTransparentMesh: 1
+--- !u!1 &420684351
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 420684352}
+  - component: {fileID: 420684353}
+  m_Layer: 0
+  m_Name: maxDown
+  m_TagString: maxDown
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &420684352
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420684351}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -1.17, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &420684353
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420684351}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 13.703114, y: 2.1982079, z: 19.488413}
+  m_Center: {x: 0.38801765, y: 0.5991039, z: 10.542645}
 --- !u!1 &429241179
 GameObject:
   m_ObjectHideFlags: 0
@@ -3674,6 +3705,68 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 479285215}
   m_CullTransparentMesh: 1
+--- !u!1 &483967206
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 483967207}
+  - component: {fileID: 483967209}
+  - component: {fileID: 483967208}
+  m_Layer: 0
+  m_Name: maxRight
+  m_TagString: maxRight
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &483967207
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483967206}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 6.94, y: 4.5, z: 10.78}
+  m_LocalScale: {x: 19.1, y: 12.6, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!65 &483967208
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483967206}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 3.3614879}
+  m_Center: {x: -1.5234398e-16, y: 0, z: -1.1807443}
+--- !u!33 &483967209
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483967206}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &550259678
 GameObject:
   m_ObjectHideFlags: 0
@@ -3720,14 +3813,76 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 550259679}
   SpawnQuality: 0
   SpawnCount: 0
   GameOn: 0
   weightedChance: 32000000140000000f0000000a00000005000000
+--- !u!1 &581427429
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 581427430}
+  - component: {fileID: 581427432}
+  - component: {fileID: 581427431}
+  m_Layer: 0
+  m_Name: maxBack
+  m_TagString: maxBack
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &581427430
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 581427429}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.42565012, y: 4.5, z: 1.1}
+  m_LocalScale: {x: 12.48, y: 12.6, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &581427431
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 581427429}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 3.5095015}
+  m_Center: {x: 0, y: 0, z: 1.2547507}
+--- !u!33 &581427432
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 581427429}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &596998013
 GameObject:
   m_ObjectHideFlags: 0
@@ -3774,9 +3929,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 596998014}
   SpawnQuality: 0
   SpawnCount: 0
@@ -4127,9 +4282,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 638433028}
   SpawnQuality: 0
   SpawnCount: 0
@@ -4565,9 +4720,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 667580889}
   SpawnQuality: 0
   SpawnCount: 0
@@ -4619,9 +4774,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 675953723}
   SpawnQuality: 0
   SpawnCount: 0
@@ -4673,9 +4828,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 678066699}
   SpawnQuality: 0
   SpawnCount: 0
@@ -4867,9 +5022,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 717052590}
   SpawnQuality: 0
   SpawnCount: 0
@@ -5068,8 +5223,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 0.9425678, z: 1}
+  m_Center: {x: 0, y: 0.028716087, z: 0}
 --- !u!23 &751483893
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -5204,14 +5359,104 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 781883175}
   SpawnQuality: 0
   SpawnCount: 0
   GameOn: 0
   weightedChance: 32000000140000000f0000000a00000005000000
+--- !u!1 &795482637
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 795482638}
+  - component: {fileID: 795482640}
+  - component: {fileID: 795482639}
+  m_Layer: 0
+  m_Name: Cylinder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &795482638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795482637}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -12.42, z: 0}
+  m_LocalScale: {x: 0.22222224, y: 16.666664, z: 0.22222224}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1043639156}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &795482639
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795482637}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 45aea75c47cb79a478ab60c4f5c924ce, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &795482640
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795482637}
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &803861745
 GameObject:
   m_ObjectHideFlags: 0
@@ -5317,9 +5562,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 818820850}
   SpawnQuality: 0
   SpawnCount: 0
@@ -5511,9 +5756,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 826868667}
   SpawnQuality: 0
   SpawnCount: 0
@@ -5677,9 +5922,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 839425562}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6017,9 +6262,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 867583890}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6071,9 +6316,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 867660890}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6125,9 +6370,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 896330417}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6291,9 +6536,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 909034945}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6345,9 +6590,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 911937092}
   SpawnQuality: 0
   SpawnCount: 0
@@ -6406,8 +6651,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1, z: 0.8815291}
+  m_Center: {x: 3.0549815e-18, y: 0, z: 0.059235215}
 --- !u!23 &916778496
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -7062,9 +7307,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 965135834}
   SpawnQuality: 0
   SpawnCount: 0
@@ -7116,9 +7361,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 992354893}
   SpawnQuality: 0
   SpawnCount: 0
@@ -7618,9 +7863,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1039697372}
   SpawnQuality: 0
   SpawnCount: 0
@@ -7667,7 +7912,8 @@ Transform:
   - {fileID: 305835552}
   - {fileID: 152667868}
   - {fileID: 1569146554}
-  - {fileID: 1571330889}
+  - {fileID: 1967347122}
+  - {fileID: 795482638}
   m_Father: {fileID: 33463511}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &1043639157
@@ -7711,7 +7957,7 @@ MonoBehaviour:
   openVelocity: -100
   closeVelocity: 100
   motorPower: 10000
-  button: {fileID: 1777851012}
+  button: {fileID: 1777851015}
 --- !u!54 &1043639160
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -7751,19 +7997,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9861dbc1e0a83d458aa1333382a7a61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClawControl3D
-  upButton: {fileID: 0}
-  downButton: {fileID: 0}
-  leftButton: {fileID: 0}
-  rightButton: {fileID: 0}
-  grabButton: {fileID: 0}
-  descendButton: {fileID: 0}
-  Up: {fileID: 0}
-  Down: {fileID: 0}
+  upButton: {fileID: 41970026}
+  downButton: {fileID: 1142670734}
+  leftButton: {fileID: 1199502468}
+  rightButton: {fileID: 1558950389}
+  grabButton: {fileID: 1777851015}
+  descendButton: {fileID: 217490922}
+  ascendButton: {fileID: 1957129881}
   rb: {fileID: 1043639160}
   GameOn: 0
   clawActive: 0
   canAscend: 1
   canDescend: 1
+  canForward: 1
+  canBack: 1
+  canLeft: 1
+  canRight: 1
 --- !u!1 &1047842185
 GameObject:
   m_ObjectHideFlags: 0
@@ -8210,9 +8459,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1090975236}
   SpawnQuality: 0
   SpawnCount: 0
@@ -8264,9 +8513,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1094910689}
   SpawnQuality: 0
   SpawnCount: 0
@@ -8299,7 +8548,7 @@ Transform:
   m_GameObject: {fileID: 1096356281}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.43, y: 1.83, z: -0.49}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8333,7 +8582,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -8576,9 +8825,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1127238203}
   SpawnQuality: 0
   SpawnCount: 0
@@ -8613,7 +8862,7 @@ RectTransform:
   m_GameObject: {fileID: 1142670731}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1434839452}
@@ -8621,8 +8870,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -954, y: -134}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -1004.00006, y: -220}
+  m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1142670733
 MonoBehaviour:
@@ -8713,8 +8962,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9056,9 +9305,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1168846571}
   SpawnQuality: 0
   SpawnCount: 0
@@ -9256,9 +9505,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1193281221}
   SpawnQuality: 0
   SpawnCount: 0
@@ -9310,9 +9559,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1194476656}
   SpawnQuality: 0
   SpawnCount: 0
@@ -9347,7 +9596,7 @@ RectTransform:
   m_GameObject: {fileID: 1199502465}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2023735735}
@@ -9355,8 +9604,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -286, y: -134}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -1136.5, y: -149.8}
+  m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1199502467
 MonoBehaviour:
@@ -9447,8 +9696,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9511,9 +9760,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1203432087}
   SpawnQuality: 0
   SpawnCount: 0
@@ -9678,9 +9927,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1219895608}
   SpawnQuality: 0
   SpawnCount: 0
@@ -9732,9 +9981,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1221657475}
   SpawnQuality: 0
   SpawnCount: 0
@@ -10247,9 +10496,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1267060644}
   SpawnQuality: 0
   SpawnCount: 0
@@ -10494,7 +10743,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1289589211}
   - component: {fileID: 1289589214}
-  - component: {fileID: 1289589213}
   - component: {fileID: 1289589212}
   m_Layer: 0
   m_Name: Glass
@@ -10539,55 +10787,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1289589213
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1289589210}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 427527311e8be9646b39a7e703d4e4af, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!33 &1289589214
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -10642,9 +10841,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1291807459}
   SpawnQuality: 0
   SpawnCount: 0
@@ -10696,9 +10895,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1303177172}
   SpawnQuality: 0
   SpawnCount: 0
@@ -10747,6 +10946,12 @@ Transform:
   - {fileID: 1418054881}
   - {fileID: 834350101}
   - {fileID: 1289589211}
+  - {fileID: 1947899939}
+  - {fileID: 420684352}
+  - {fileID: 1740963228}
+  - {fileID: 581427430}
+  - {fileID: 2000514539}
+  - {fileID: 483967207}
   - {fileID: 1595316491}
   - {fileID: 917083091}
   - {fileID: 916778494}
@@ -10948,9 +11153,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1335705127}
   SpawnQuality: 0
   SpawnCount: 0
@@ -11778,9 +11983,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1438412883}
   SpawnQuality: 0
   SpawnCount: 0
@@ -12342,9 +12547,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1552151084}
   SpawnQuality: 0
   SpawnCount: 0
@@ -12379,7 +12584,7 @@ RectTransform:
   m_GameObject: {fileID: 1558950386}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 326614741}
@@ -12387,8 +12592,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 359, y: -134}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -863.80005, y: -149}
+  m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1558950388
 MonoBehaviour:
@@ -12479,8 +12684,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -12749,143 +12954,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1569146553}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1571330885
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1571330889}
-  - component: {fileID: 1571330888}
-  - component: {fileID: 1571330887}
-  - component: {fileID: 1571330886}
-  m_Layer: 0
-  m_Name: Camera (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1571330886
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1571330885}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!81 &1571330887
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1571330885}
-  m_Enabled: 1
---- !u!20 &1571330888
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1571330885}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 50
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
-  orthographic: 0
-  orthographic size: 5
-  m_Depth: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &1571330889
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1571330885}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.69, z: -7.95}
-  m_LocalScale: {x: 2.2222223, y: 3.3206193, z: 2.2279084}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1043639156}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1572417361
 GameObject:
   m_ObjectHideFlags: 0
@@ -12932,9 +13000,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1572417362}
   SpawnQuality: 0
   SpawnCount: 0
@@ -12986,9 +13054,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1580457599}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13040,9 +13108,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1586037366}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13343,9 +13411,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1608749850}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13397,9 +13465,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1615397763}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13451,9 +13519,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1621707983}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13617,9 +13685,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1664096267}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13671,9 +13739,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1674174356}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13725,9 +13793,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1683854062}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13779,9 +13847,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1685446584}
   SpawnQuality: 0
   SpawnCount: 0
@@ -13833,9 +13901,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1715565829}
   SpawnQuality: 0
   SpawnCount: 0
@@ -14034,14 +14102,76 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1725363154}
   SpawnQuality: 0
   SpawnCount: 0
   GameOn: 0
   weightedChance: 32000000140000000f0000000a00000005000000
+--- !u!1 &1740963227
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1740963228}
+  - component: {fileID: 1740963230}
+  - component: {fileID: 1740963229}
+  m_Layer: 0
+  m_Name: maxForward
+  m_TagString: maxForward
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1740963228
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740963227}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.42565012, y: 4.5, z: 20.77}
+  m_LocalScale: {x: 12.48, y: 12.6, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1740963229
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740963227}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 4.1134186}
+  m_Center: {x: 0, y: 0, z: -1.5567093}
+--- !u!33 &1740963230
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740963227}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1752196895
 GameObject:
   m_ObjectHideFlags: 0
@@ -14290,9 +14420,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1757001085}
   SpawnQuality: 0
   SpawnCount: 0
@@ -14344,9 +14474,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1760256205}
   SpawnQuality: 0
   SpawnCount: 0
@@ -14508,8 +14638,8 @@ GameObject:
   - component: {fileID: 1777851010}
   - component: {fileID: 1777851014}
   - component: {fileID: 1777851013}
-  - component: {fileID: 1777851012}
   - component: {fileID: 1777851011}
+  - component: {fileID: 1777851015}
   m_Layer: 5
   m_Name: GrabButton
   m_TagString: Untagged
@@ -14534,7 +14664,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -955.99976, y: 691.9999}
+  m_AnchoredPosition: {x: -349, y: -222}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1777851011
@@ -14593,19 +14723,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
---- !u!114 &1777851012
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1777851009}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 909dc7153aca234449c88d62e1eda259, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MyButton
-  buttonPressed: 0
 --- !u!114 &1777851013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14644,6 +14761,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1777851009}
   m_CullTransparentMesh: 1
+--- !u!114 &1777851015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777851009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909dc7153aca234449c88d62e1eda259, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MyButton
+  buttonPressed: 0
 --- !u!1 &1790706279
 GameObject:
   m_ObjectHideFlags: 0
@@ -14852,9 +14982,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1800246526}
   SpawnQuality: 0
   SpawnCount: 0
@@ -14906,9 +15036,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1821139431}
   SpawnQuality: 0
   SpawnCount: 0
@@ -14931,7 +15061,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1850291003
 RectTransform:
   m_ObjectHideFlags: 0
@@ -15040,9 +15170,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1852295467}
   SpawnQuality: 0
   SpawnCount: 0
@@ -15339,9 +15469,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1874917068}
   SpawnQuality: 0
   SpawnCount: 0
@@ -15424,9 +15554,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1878675676}
   SpawnQuality: 0
   SpawnCount: 0
@@ -15478,9 +15608,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1879406817}
   SpawnQuality: 0
   SpawnCount: 0
@@ -15842,151 +15972,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1897630576}
   SpawnQuality: 0
   SpawnCount: 0
   GameOn: 0
   weightedChance: 32000000140000000f0000000a00000005000000
---- !u!1 &1898530957
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1898530961}
-  - component: {fileID: 1898530960}
-  - component: {fileID: 1898530959}
-  - component: {fileID: 1898530958}
-  m_Layer: 0
-  m_Name: Camera (2)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &1898530958
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898530957}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!81 &1898530959
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898530957}
-  m_Enabled: 1
---- !u!20 &1898530960
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898530957}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 50
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
-  orthographic: 0
-  orthographic size: 5
-  m_Depth: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &1898530961
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898530957}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.183272, y: -0.18718545, z: 0.035647552, w: -0.9644181}
-  m_LocalPosition: {x: -1.3701773, y: 16.540913, z: -9.505113}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1908713018
 GameObject:
   m_ObjectHideFlags: 0
@@ -16033,9 +16026,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 1908713019}
   SpawnQuality: 0
   SpawnCount: 0
@@ -16217,6 +16210,59 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1946587509}
   m_CullTransparentMesh: 1
+--- !u!1 &1947899938
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1947899939}
+  - component: {fileID: 1947899940}
+  m_Layer: 0
+  m_Name: maxUp
+  m_TagString: maxUp
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1947899939
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947899938}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 11, z: 10.9}
+  m_LocalScale: {x: 13.2, y: 1, z: 20}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1947899940
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947899938}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1.5763264, z: 1}
+  m_Center: {x: 0, y: -0.2881632, z: 0}
 --- !u!54 &1952988794
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -16362,8 +16408,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 359, y: -2.0000153}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 339, y: -94.11}
+  m_SizeDelta: {x: 150, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1957129880
 MonoBehaviour:
@@ -16472,6 +16518,143 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1957129878}
   m_CullTransparentMesh: 1
+--- !u!1 &1967347121
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1967347122}
+  - component: {fileID: 1967347125}
+  - component: {fileID: 1967347124}
+  - component: {fileID: 1967347123}
+  m_Layer: 0
+  m_Name: Camera (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1967347122
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967347121}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.15850271, y: 0, z: 0, w: 0.98735857}
+  m_LocalPosition: {x: -0.18, y: 2.8, z: -16.1}
+  m_LocalScale: {x: 2.2222223, y: 3.282951, z: 2.2451932}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1043639156}
+  m_LocalEulerAnglesHint: {x: 18.24, y: 0, z: 0}
+--- !u!114 &1967347123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967347121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!81 &1967347124
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967347121}
+  m_Enabled: 1
+--- !u!20 &1967347125
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967347121}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
 --- !u!1 &1991363276
 GameObject:
   m_ObjectHideFlags: 0
@@ -16611,6 +16794,68 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1991363276}
   m_CullTransparentMesh: 1
+--- !u!1 &2000514538
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2000514539}
+  - component: {fileID: 2000514541}
+  - component: {fileID: 2000514540}
+  m_Layer: 0
+  m_Name: maxLeft
+  m_TagString: maxLeft
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2000514539
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000514538}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -6.29, y: 4.5, z: 10.78}
+  m_LocalScale: {x: 19.1, y: 12.6, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1323413520}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!65 &2000514540
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000514538}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 3.9535983}
+  m_Center: {x: 2.8381874e-16, y: 0, z: 1.4767991}
+--- !u!33 &2000514541
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000514538}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &2000798821
 GameObject:
   m_ObjectHideFlags: 0
@@ -16709,9 +16954,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2006889879}
   SpawnQuality: 0
   SpawnCount: 0
@@ -16763,9 +17008,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2010898483}
   SpawnQuality: 0
   SpawnCount: 0
@@ -16817,9 +17062,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2010956377}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17062,9 +17307,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2030451882}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17321,9 +17566,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2059080122}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17375,9 +17620,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2060935785}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17429,9 +17674,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2100187733}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17483,9 +17728,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2105980781}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17653,7 +17898,7 @@ Transform:
   m_GameObject: {fileID: 2111709638}
   serializedVersion: 2
   m_LocalRotation: {x: 0.087938115, y: 0, z: 0, w: 0.99612594}
-  m_LocalPosition: {x: 3.69, y: 11.03, z: -13.9}
+  m_LocalPosition: {x: 607, y: 612, z: -500}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17705,9 +17950,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlushieSpawner
   PlushieSingle: {fileID: 2746165896804444318, guid: b1ef763d3d5a5374186ffc67ad03134d, type: 3}
   PlushieDuo: {fileID: 7823915825450903215, guid: ec9481d7798f86049961747b99a75a31, type: 3}
-  PlushieTrio: {fileID: 6445301882884957565, guid: 7737c649184054e4bb833cabc509fbe1, type: 3}
+  PlushieTrio: {fileID: 1044673676244264475, guid: e288b09b18ad52247930a9b13c5e22a9, type: 3}
   PlushieBig: {fileID: 7600814676510201308, guid: 07d68b5ebb192174199b4f93a9344f91, type: 3}
-  PlushieLegendary: {fileID: 1569284847993538447, guid: 979eef28a4284d84690a4e2c407bf534, type: 3}
+  PlushieLegendary: {fileID: 2682433855826341103, guid: 816e2e2d0711ae440af688c2602a9173, type: 3}
   spawnLocation: {fileID: 2133453899}
   SpawnQuality: 0
   SpawnCount: 0
@@ -17794,7 +18039,7 @@ MonoBehaviour:
   openVelocity: -100
   closeVelocity: 100
   motorPower: 100
-  button: {fileID: 1777851012}
+  button: {fileID: 0}
 --- !u!114 &919132148346007320
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18870,4 +19115,3 @@ SceneRoots:
   - {fileID: 33463511}
   - {fileID: 2111709642}
   - {fileID: 197333868}
-  - {fileID: 1898530961}

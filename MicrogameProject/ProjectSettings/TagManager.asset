@@ -17,6 +17,12 @@ TagManager:
   - Jumbo
   - Legendary
   - resultCylinder
+  - maxUp
+  - maxDown
+  - maxRight
+  - maxLeft
+  - maxForward
+  - maxBack
   layers:
   - Default
   - TransparentFX

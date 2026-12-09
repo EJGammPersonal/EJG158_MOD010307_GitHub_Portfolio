@@ -24,14 +24,14 @@ public class PlushieScoreScript : MonoBehaviour
         if (plushieCollision.gameObject.CompareTag("Triple"))
         {
             Debug.Log("PlushieTripleDetected");
-            clawMachineGame.pointsRemaining -= 3;
+            clawMachineGame.pointsRemaining -= 10;
             clawMachineGame.tokensLeft();
             Debug.Log("TriplePlushieScored");
         }
         if (plushieCollision.gameObject.CompareTag("Jumbo"))
         {
             Debug.Log("PlushieJumboDetected");
-            clawMachineGame.pointsRemaining -= 10;
+            clawMachineGame.pointsRemaining -= 15;
             clawMachineGame.tokensLeft();
             Debug.Log("JumboPlushieScored");
         }
