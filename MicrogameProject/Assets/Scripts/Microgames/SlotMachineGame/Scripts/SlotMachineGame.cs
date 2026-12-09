@@ -18,6 +18,7 @@ public class SlotMachineGame : MicrogameBehaviour
     public int HighScore;
     public SwitchDown SwitchDown;
     public ScoreWeighting scoreWeighting;
+    public HighscoresScript highscoresScript;
 
     public SlotMachine SlotMachine;
 
@@ -64,6 +65,11 @@ public class SlotMachineGame : MicrogameBehaviour
             if (pointsLeft >= HighScore)
             {
                 Win();
+            }
+            if (pointsLeft > highscoresScript.currentSlot)
+            {
+                highscoresScript.currentSlot = pointsLeft;
+                highscoresScript.UpdateSlot();
             }
         }
     

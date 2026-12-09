@@ -40,6 +40,7 @@ public class RussianRouletteControl : MonoBehaviour
     public JimothyHandScript jimothyHandScript;
     public PlayerHandScripts playerHandScripts;
     public RevolverMovement revolverMovement;
+    public int Streak;
     public void GameStart()
     {
         GameOn = true;
@@ -237,7 +238,7 @@ public class RussianRouletteControl : MonoBehaviour
         {
             return;
         }
-        else if(state == RevolverState.PlayerTurn)
+        else if(state == RevolverState.PlayerTurn && PPoints > 1)
         {
            StartCoroutine(PSpinningEnum());
         }

@@ -1640,12 +1640,13 @@ MonoBehaviour:
   PlayArea: {fileID: 929963539}
   PlayArea3D: {fileID: 33463509}
   progressText: {fileID: 1946587511}
-  pointsRemaining: 25
+  pointsRemaining: 0
   ClawMachine3D: 0
   clawControl: {fileID: 919132148346007320}
   clawControl3D: {fileID: 1043639161}
   plushieSpawner: {fileID: 2016499176}
-  pointsLeft: 25
+  highscoresScript: {fileID: 1228383917}
+  pointsLeft: 0
 --- !u!1 &179232326
 GameObject:
   m_ObjectHideFlags: 0
@@ -3537,7 +3538,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &460824342
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9989,6 +9990,59 @@ MonoBehaviour:
   SpawnCount: 0
   GameOn: 0
   weightedChance: 32000000140000000f0000000a00000005000000
+--- !u!1 &1228383916
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1228383918}
+  - component: {fileID: 1228383917}
+  m_Layer: 0
+  m_Name: HighscoreTracker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1228383917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1228383916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1475544a8311f34ebcf5bb769602cf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HighscoresScript
+  HighscoreRC: 0
+  HighscoreClaw: 0
+  HighscoreSlot: 0
+  HighscoreRussian: 0
+  RussianStreak: 0
+  RCHigh: {fileID: 0}
+  ClawHigh: {fileID: 0}
+  SlotHigh: {fileID: 0}
+  RussianHigh: {fileID: 0}
+--- !u!4 &1228383918
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1228383916}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -832.9483, y: -530.97107, z: 919.6689}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1245953584
 GameObject:
   m_ObjectHideFlags: 0
@@ -18832,3 +18886,4 @@ SceneRoots:
   - {fileID: 33463511}
   - {fileID: 2111709642}
   - {fileID: 197333868}
+  - {fileID: 1228383918}

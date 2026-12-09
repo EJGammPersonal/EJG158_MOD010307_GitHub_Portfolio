@@ -3,6 +3,7 @@ using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SocialPlatforms.Impl;
 namespace MicrogameCourse.Framework
 {
     public sealed class MicrogameSession : MonoBehaviour
@@ -15,10 +16,11 @@ namespace MicrogameCourse.Framework
         [SerializeField] private GameObject playArea;
         [SerializeField] private TextMeshProUGUI timerText;
         [SerializeField] private TextMeshProUGUI resultText;
-        [SerializeField] private TextMeshProUGUI HighScoreRC;
-        [SerializeField] private TextMeshProUGUI HighScoreClaw;
-        [SerializeField] private TextMeshProUGUI HighScoreSlot;
-        [SerializeField] private TextMeshProUGUI HighScoreRussian;
+        // [SerializeField] private TextMeshProUGUI scoreText;
+        // [SerializeField] private TextMeshProUGUI HighScoreRC;
+        // [SerializeField] private TextMeshProUGUI HighScoreClaw;
+        // [SerializeField] private TextMeshProUGUI HighScoreSlot;
+        // [SerializeField] private TextMeshProUGUI HighScoreRussian;
         // [SerializeField] private int PlushieScore;
         // [SerializeField] private int RussianScore;
         // [SerializeField] private int SlotScore;

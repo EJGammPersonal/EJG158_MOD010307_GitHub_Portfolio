@@ -16,8 +16,10 @@ public class RussianRouletteGame : MicrogameBehaviour
     public int pointsLeft;
     public GameObject gameUI;
     public GameObject GameSpace;
+    public int Streak;
 
     public RussianRouletteControl RouletteControl;
+    public HighscoresScript highscoresScript;
 
     public override void Begin(MicrogameSession session)
         {
@@ -33,6 +35,7 @@ public class RussianRouletteGame : MicrogameBehaviour
             if (!isRunning) return;
             Win();
             gameUI.SetActive(false);
+            highscoresScript.RussianStreak += 1;
         }
 
     public void LoseGame()
@@ -42,6 +45,7 @@ public class RussianRouletteGame : MicrogameBehaviour
             pointsLeft --;
             Lose();
             gameUI.SetActive(false);
+            highscoresScript.RussianStreak = 0;
         }      
     }
 }

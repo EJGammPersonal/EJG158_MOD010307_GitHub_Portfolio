@@ -25,6 +25,7 @@ public class ClawMachineGame : MicrogameBehaviour
     public ClawControl clawControl;
     public ClawControl3D clawControl3D;
     public PlushieSpawner plushieSpawner;
+    public HighscoresScript highscoresScript;
     
 
     public int pointsLeft;
@@ -66,13 +67,16 @@ public class ClawMachineGame : MicrogameBehaviour
             pointsLeft--;
             UpdateProgress();
 
-            if (pointsLeft <= 0)
-            Win();
+            if (pointsLeft >= highscoresScript.HighscoreClaw)
+            {
+                highscoresScript.HighscoreClaw = pointsLeft;
+                highscoresScript.UpdateClaw();
+            }
         }
         
     public void UpdateProgress()
         {
-            progressText.text = $"Points Left: {pointsLeft}";
+            progressText.text = $"Plushie Score: {pointsLeft}";
         }
 
 }

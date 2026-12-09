@@ -131,13 +131,13 @@ public class SwitchDown : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         if (pullCount == 0)
         {
-            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Input.GetMouseButtonDown(0));
+            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Mouse.current.leftButton.isPressed);
             state = SwitchPulls.Pull1;
             PullSwitch();
         }
         else if (pullCount == 1)
         {
-            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Input.GetMouseButtonDown(0));
+            yield return new WaitUntil(() => (Keyboard.current != null && Keyboard.current.spaceKey.isPressed) || Keyboard.current != null && Mouse.current.leftButton.isPressed);
             state = SwitchPulls.Pull2;
             PullSwitch();
         }
