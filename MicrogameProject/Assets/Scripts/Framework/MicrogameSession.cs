@@ -15,7 +15,15 @@ namespace MicrogameCourse.Framework
         [SerializeField] private GameObject playArea;
         [SerializeField] private TextMeshProUGUI timerText;
         [SerializeField] private TextMeshProUGUI resultText;
-        [SerializeField, Min(1f)] private float durationSeconds = 10f;
+        [SerializeField] private TextMeshProUGUI HighScoreRC;
+        [SerializeField] private TextMeshProUGUI HighScoreClaw;
+        [SerializeField] private TextMeshProUGUI HighScoreSlot;
+        [SerializeField] private TextMeshProUGUI HighScoreRussian;
+        // [SerializeField] private int PlushieScore;
+        // [SerializeField] private int RussianScore;
+        // [SerializeField] private int SlotScore;
+        // [SerializeField] private int RCScore;
+        [SerializeField, Min(1f)] private float durationSeconds = 1f;
         public bool Paused { get; set; }
 
         private Phase currentPhase;
@@ -76,9 +84,30 @@ namespace MicrogameCourse.Framework
             resultText.text = won ? "Winner!" : "Times Up!";
         }
 
+        // public void UpdateRCHighscore(bool highscorerc)
+        // {
+        //     HighScoreRC.text = $"Highscore: {remainingSeconds}";
+        // }
+
+        // public void UpdateClawHighscore(bool highscoreclaw)
+        // {
+        //     HighScoreClaw.text = $"Highscore: {PlushieScore}";
+        // }
+
+        // public void UpdateSlotHighscore(bool highscoreSlot)
+        // {
+        //     HighScoreSlot.text = $"Highscore: {SlotScore}";
+        // }
+
+        // public void UpdateRouletteHighscore(bool highscoreRoulette)
+        // {
+        //     HighScoreRussian.text = $"Highscore: {RussianScore}";
+        // }
+
+
         private void ShowTime()
         {
-            timerText.text = $"Time : {remainingSeconds}";
+            timerText.text = $"Time : {remainingSeconds.ToString("F2")}";
         }
     }
 }

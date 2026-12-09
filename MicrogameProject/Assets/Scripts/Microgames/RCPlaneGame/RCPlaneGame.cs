@@ -14,6 +14,7 @@ public class RCPlaneGame : MicrogameBehaviour
     public GameObject RingMid;
     public GameObject RingHigh;
     [SerializeField] private TextMeshProUGUI progressText;
+    public int Highscore;
     
     public int pointsRemaining = 10;
 
