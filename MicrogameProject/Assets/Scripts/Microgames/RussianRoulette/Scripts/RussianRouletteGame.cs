@@ -12,36 +12,40 @@ public class RussianRouletteGame : MicrogameBehaviour
     [SerializeField] private RectTransform playArea;
     
     [SerializeField] private TextMeshProUGUI progressText;
-    public int pointsRemaining = 5;
+    public int pointsRemaining = 1;
     public int pointsLeft;
+    public GameObject gameUI;
+    public GameObject GameSpace;
+    public int Streak;
 
     public RussianRouletteControl RouletteControl;
+    public HighscoresScript highscoresScript;
 
     public override void Begin(MicrogameSession session)
         {
             base.Begin(session);
             pointsLeft = pointsRemaining;
             RouletteControl.GameStart();
-            UpdateProgress();
-            
+            gameUI.SetActive(true); 
+            GameSpace.SetActive(true); 
         }
 
-    public void tokensLeft()
+    public void WinGame()
+        {
+            if (!isRunning) return;
+            Win();
+            gameUI.SetActive(false);
+            highscoresScript.RussianStreak += 1;
+        }
+
+    public void LoseGame()
         {
             if (!isRunning) return;
 
-            pointsLeft--;
-            UpdateProgress();
-
-            if (pointsLeft <= 0)
-            Win();
-        }
-        
-    public void UpdateProgress()
-        {
-            
-            progressText.text = $"Points Left: {pointsLeft}";
-        }
-
-}
+            pointsLeft --;
+            Lose();
+            gameUI.SetActive(false);
+            highscoresScript.RussianStreak = 0;
+        }      
+    }
 }

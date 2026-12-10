@@ -10,8 +10,8 @@ namespace MicrogameCourse.Framework
         private const string MenuScene = "MainMenu";
         private const string RCPlaneSchool = "RCPlaneSchool";
         private const string ClawMachine = "ClawMachine";
-        private const string SlotsMachine = "SlotMachine";
-        private const string RussianRoulette = "Russian Roulette";
+        private const string SlotsMachine = "SlotsMachine";
+        private const string RussianRoulette = "RussianRoulette";
         private bool isLoading;
 
         public void OpenRC()

@@ -11,6 +11,8 @@ public class ScoreWeighting : MonoBehaviour
     public ResultSprite c;
     public TextMeshProUGUI Scoretext;
     public int ResultScore;
+    public bool FairPlay = false;
+    public bool Default = false;
 
     public int CheckLine()
     {
@@ -78,5 +80,6 @@ public class ScoreWeighting : MonoBehaviour
     public void ScoreUpdate()
     {
          Scoretext.text = "Score: " + ResultScore;
+         
     }
 }

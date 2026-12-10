@@ -16,6 +16,13 @@ TagManager:
   - Triple
   - Jumbo
   - Legendary
+  - resultCylinder
+  - maxUp
+  - maxDown
+  - maxRight
+  - maxLeft
+  - maxForward
+  - maxBack
   layers:
   - Default
   - TransparentFX
@@ -23,6 +30,7 @@ TagManager:
   - Machine
   - Water
   - UI
+  - MachineGuard
   - 
   - 
   - 
@@ -47,8 +55,7 @@ TagManager:
   - 
   - 
   - 
-  - 
-  - Table
+  - Buttons
   m_SortingLayers:
   - name: Default
     uniqueID: 0

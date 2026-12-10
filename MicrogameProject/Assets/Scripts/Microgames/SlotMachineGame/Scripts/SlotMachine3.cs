@@ -17,20 +17,34 @@ public class SlotMachine3 : MonoBehaviour
     public ScoreWeighting scoreWeighting;
     public int SlotValue; 
     public int SlotSpinCount;
-    public GameObject Cherry;
+   public GameObject Cherry;
+    public GameObject CylinderCherry;
     public GameObject Melon;
+    public GameObject CylinderMelon;    
     public GameObject Lemon;
+    public GameObject CylinderLemon;
     public GameObject Heart;
+    public GameObject CylinderHeart;
     public GameObject Bar;
+    public GameObject CylinderBar;
     public GameObject BarBar;
+    public GameObject CylinderBarBar;
     public GameObject BarBarBar;
+    public GameObject CylinderBarBarBar;
     public GameObject Cleat;
+    public GameObject CylinderCleat;
     public GameObject Bell;
+    public GameObject CylinderBell;
     public GameObject Clover;
+    public GameObject CylinderClover;
     public GameObject Sevens;
+    public GameObject CylinderSevens;
     public GameObject SlotCylinder;
+    public Transform CylinderLocation;
     public bool Switch = false;
+    public bool FairPlay = false;
     public Transform slotLocation;
+    public float slotRotation;
     private GameObject currentResult;
     
     [SerializeField] private GameObject[] SlotSprites;
@@ -58,14 +72,30 @@ public class SlotMachine3 : MonoBehaviour
         Debug.Log("SpinsAttempted");
     }
 
+    public void Update()
+    {
+        slotRotation = SlotCylinder.transform.eulerAngles.z;
+    }
+
+    public void FairPlayOn()
+    {
+        FairPlay = true;
+    }
+
     public void SwitchUsed()
     {
+        if(FairPlay == false)
         {
             ShowResults();
             SlotSpinCount--;
             Switch = true;
         }
-        
+        else if(FairPlay == true)
+        {
+            SpinBasedPull();
+            SlotSpinCount--;
+            Switch = true;
+        }
     }
     public void ShowResults()
 
@@ -137,6 +167,63 @@ public class SlotMachine3 : MonoBehaviour
         Switch = false;
         SlotCylinder.SetActive(true);
         Destroy(currentResult);
+        Destroy(GameObject.FindWithTag("resultCylinder"));
     }
+
+     public void SpinBasedPull()
+    {
+        if(slotRotation >= 0 && slotRotation < 36)
+        {
+            Instantiate(CylinderBar, CylinderLocation.position, Quaternion.Euler(0, 90, 0));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Bar;
+        }
+        else if(slotRotation >= 36 && slotRotation < 72)
+        {
+            Instantiate(CylinderSevens, CylinderLocation.position, Quaternion.Euler(0, 90, 57));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Sevens;
+        }
+        else if(slotRotation >= 72 && slotRotation < 108)
+        {
+            Instantiate(CylinderLemon, CylinderLocation.position, Quaternion.Euler(0, 90, 93));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Lemon;
+        }
+        else if(slotRotation >= 108 && slotRotation < 144)
+        {
+            Instantiate(CylinderHeart, CylinderLocation.position, Quaternion.Euler(0, 90, 126));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Heart;
+        }
+        else if(slotRotation >= 144 && slotRotation < 180)
+        {
+            Instantiate(CylinderClover, CylinderLocation.position, Quaternion.Euler(0, 90, 156));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Clover;
+        }
+        else if(slotRotation >= 180 && slotRotation < 216)
+        {
+            Instantiate(CylinderCleat, CylinderLocation.position, Quaternion.Euler(0, 90, 189));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Cleat;
+        }
+        else if(slotRotation >= 216 && slotRotation < 252)
+        {
+            Instantiate(CylinderCherry, CylinderLocation.position, Quaternion.Euler(0, 90, 231));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Cherry;
+        }
+        else if(slotRotation >= 252 && slotRotation < 288)
+        {
+            Instantiate(CylinderBell, CylinderLocation.position, Quaternion.Euler(0, 90, 262));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.Bell;
+        }
+        else if(slotRotation >= 288 && slotRotation < 324)
+        {
+            Instantiate(CylinderBarBarBar, CylinderLocation.position, Quaternion.Euler(0, 90, 291));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.BarBarBar;
+        }
+        else if(slotRotation >= 324 && slotRotation < 360)
+        {
+            Instantiate(CylinderBarBar, CylinderLocation.position, Quaternion.Euler(0, 90, 321));
+            scoreWeighting.c = ScoreWeighting.ResultSprite.BarBar;
+        }
+         SlotCylinder.SetActive(false);
+    }
+   
    
 }

@@ -5,6 +5,7 @@ namespace MicrogameCourse.Framework
     {
         //Microgame Session
         protected bool isRunning { get; private set; }
+        public int timerValue;
 
         protected MicrogameSession Session { get; private set; }
 

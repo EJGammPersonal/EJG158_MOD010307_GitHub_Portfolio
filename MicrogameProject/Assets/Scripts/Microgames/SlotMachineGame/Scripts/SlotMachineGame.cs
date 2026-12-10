@@ -10,10 +10,15 @@ namespace MicrogameCourse.Microgames
 public class SlotMachineGame : MicrogameBehaviour
 {
     [SerializeField] private RectTransform playArea;
-    
+
     [SerializeField] private TextMeshProUGUI progressText;
-    public int pointsRemaining = 5;
+    [SerializeField] private TextMeshProUGUI highscoreText;
+    public int pointsRemaining;
     public int pointsLeft;
+    public int HighScore;
+    public SwitchDown SwitchDown;
+    public ScoreWeighting scoreWeighting;
+    public HighscoresScript highscoresScript;
 
     public SlotMachine SlotMachine;
 
@@ -22,26 +27,52 @@ public class SlotMachineGame : MicrogameBehaviour
             base.Begin(session);
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
+            SwitchDown.GameOn();
+            HighScore = Random.Range(0, 1000);
             UpdateProgress();
-            
+            Debug.Log("MicrogameBehaviourStarted");
+            //Session.Paused = true;
         }
+    
 
     public void tokensLeft()
         {
-            if (!isRunning) return;
+            // if (!isRunning) return;
 
-            pointsLeft--;
-            UpdateProgress();
+            // pointsLeft--;
+            // UpdateProgress();
 
-            if (pointsLeft <= 0)
-            Win();
+            // if (pointsLeft >= HighScore)
+            // {
+            //     Win();
+            // }
+
         }
         
     public void UpdateProgress()
         {
-            
-            progressText.text = $"Points Left: {pointsLeft}";
+            pointsRemaining = HighScore;
+            highscoreText.text = $"HIGHSCORE:{HighScore}";
+            progressText.text = $"SCORE: {pointsLeft}";
         }
+
+    public void Update()
+        {
+            pointsLeft = scoreWeighting.ResultScore;
+            if (!isRunning) return;
+            UpdateProgress();
+
+            if (pointsLeft >= HighScore)
+            {
+                Win();
+            }
+            if (pointsLeft > highscoresScript.currentSlot)
+            {
+                highscoresScript.currentSlot = pointsLeft;
+                highscoresScript.UpdateSlot();
+            }
+        }
+    
 
 }
 }

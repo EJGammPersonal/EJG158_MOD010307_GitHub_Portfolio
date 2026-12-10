@@ -4,38 +4,44 @@ using UnityEngine;
 public class PlushieScoreScript : MonoBehaviour
 {
     public ClawMachineGame clawMachineGame;
-    public void OnCollisionEnter(Collision plushieCollision)
+    public void OnTriggerEnter(Collider plushieCollision)
     {   
         
         if (plushieCollision.gameObject.CompareTag("Fox"))
         {
             Debug.Log("PlushieFoxDetected");
-            clawMachineGame.pointsLeft = -5;
+            clawMachineGame.pointsLeft += 5;
+            clawMachineGame.tokensLeft();
             Debug.Log("FoxPlushieScored");
         }
         if (plushieCollision.gameObject.CompareTag("Sheep"))
         {
             Debug.Log("PlushieSheepDetected");
-            clawMachineGame.pointsLeft = -5;
+            clawMachineGame.pointsLeft += 5;
+            clawMachineGame.tokensLeft();
             Debug.Log("SheepPlushieScored");
         }
         if (plushieCollision.gameObject.CompareTag("Triple"))
         {
             Debug.Log("PlushieTripleDetected");
-            clawMachineGame.pointsLeft = -3;
+            clawMachineGame.pointsLeft += 10;
+            clawMachineGame.tokensLeft();
             Debug.Log("TriplePlushieScored");
         }
         if (plushieCollision.gameObject.CompareTag("Jumbo"))
         {
             Debug.Log("PlushieJumboDetected");
-            clawMachineGame.pointsLeft = -10;
+            clawMachineGame.pointsLeft += 15;
+            clawMachineGame.tokensLeft();
             Debug.Log("JumboPlushieScored");
         }
         if (plushieCollision.gameObject.CompareTag("Legendary"))
         {
             Debug.Log("PlushieLegendaryDetected");
-            clawMachineGame.pointsLeft = -25;
+            clawMachineGame.pointsLeft += 25;
+            clawMachineGame.tokensLeft();
             Debug.Log("LegendPlushieScored");
+            
         }
     }
 }
