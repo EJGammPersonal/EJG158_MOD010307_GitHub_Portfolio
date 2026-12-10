@@ -28,7 +28,7 @@ public class SlotMachineGame : MicrogameBehaviour
             pointsLeft = pointsRemaining;
             SlotMachine.GameOn = true;
             SwitchDown.GameOn();
-            HighScore = Random.Range(0, 100);
+            HighScore = Random.Range(0, 1000);
             UpdateProgress();
             Debug.Log("MicrogameBehaviourStarted");
             //Session.Paused = true;

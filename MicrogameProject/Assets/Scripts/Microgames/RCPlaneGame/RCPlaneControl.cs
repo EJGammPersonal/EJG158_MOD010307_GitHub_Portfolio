@@ -25,6 +25,7 @@ public class RCPlaneControl : MicrogameBehaviour
     public MyButton rightButton;
     public MyButton rotateLeftButton;
     public MyButton rotateRightButton;
+    public int winInt = 10;
 
 
     public bool speedActive;
@@ -145,26 +146,38 @@ public class RCPlaneControl : MicrogameBehaviour
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 1;
+            winInt -=1;
             rCPlaneGame.RingsCollected();
             Debug.Log("RingLow");
         }
 
-        if (RingCollision.gameObject.CompareTag("Mid"))
+        else if (RingCollision.gameObject.CompareTag("Mid"))
         {
             Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 3;
+            winInt -= 3;
             rCPlaneGame.RingsCollected();
             Debug.Log("RingMid");
         }
 
-        if (RingCollision.gameObject.CompareTag("High"))
+       else if (RingCollision.gameObject.CompareTag("High"))
         {
                 Debug.Log("Collision Happened, Points Should be scored");
             Destroy(RingCollision.gameObject);
             rCPlaneGame.pointsRemaining -= 5;
+            winInt -= 5;
             rCPlaneGame.RingsCollected();
             Debug.Log("RingHigh");
+        }
+    }
+
+    public void Update()
+    {
+        if(winInt <= 0)
+        {
+            winInt = 0;
+            rCPlaneGame.pointsRemaining = 0;
         }
     }
 

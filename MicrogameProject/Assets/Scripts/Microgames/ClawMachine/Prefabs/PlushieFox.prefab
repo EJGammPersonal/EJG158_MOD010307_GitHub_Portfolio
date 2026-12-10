@@ -191,10 +191,6 @@ GameObject:
   - component: {fileID: 3267229561684914724}
   - component: {fileID: 700312588966235150}
   - component: {fileID: 3269963345719166078}
-  - component: {fileID: 7854490570017722677}
-  - component: {fileID: 6429120861363944561}
-  - component: {fileID: 3224869505583051630}
-  - component: {fileID: 3122055258711363388}
   m_Layer: 0
   m_Name: PlushieFox
   m_TagString: Fox
@@ -268,92 +264,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.630128, y: 0.74940014, z: 1}
-  m_Center: {x: -0.07138491, y: 1.4953413, z: 0}
---- !u!65 &7854490570017722677
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2746165896804444318}
-  m_Material: {fileID: 13400000, guid: 6ac2a80e64bb6cc41baa2117201a6e63, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.7943877, y: 1.5437329, z: 1}
-  m_Center: {x: 0.030287206, y: 2.6291559, z: 0}
---- !u!65 &6429120861363944561
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2746165896804444318}
-  m_Material: {fileID: 13400000, guid: 6ac2a80e64bb6cc41baa2117201a6e63, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.7408795, y: 0.4670006, z: 1}
-  m_Center: {x: -0.0334467, y: 3.1034324, z: 0}
---- !u!135 &3224869505583051630
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2746165896804444318}
-  m_Material: {fileID: 13400000, guid: 6ac2a80e64bb6cc41baa2117201a6e63, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 1.1546123
-  m_Center: {x: 0, y: 4.350291, z: 0.053090453}
---- !u!65 &3122055258711363388
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2746165896804444318}
-  m_Material: {fileID: 13400000, guid: 6ac2a80e64bb6cc41baa2117201a6e63, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 4.037781, y: 3.040299, z: 3.149109}
+  m_Center: {x: 0.06820679, y: 3.4242558, z: 0.1826477}
 --- !u!1 &6557738831404173913
 GameObject:
   m_ObjectHideFlags: 0

@@ -32,6 +32,8 @@ public class RussianRouletteControl : MonoBehaviour
     public int JPoints;
     public int JimothyAction;
     public bool GameOn;
+    public GameObject Water1;
+    public GameObject Water2;
     public Button Self;
     public Button Fire;
     public RussianRouletteGame russianRouletteGame;
@@ -50,6 +52,8 @@ public class RussianRouletteControl : MonoBehaviour
 
     IEnumerator RouletteSetup()
     {
+        Water1.SetActive(false);
+        Water2.SetActive(false);
         GameMaster.text = "Hey man, How are you?";
         jimothyHandScript.wave();
         yield return new WaitForSeconds(2f);
@@ -178,6 +182,8 @@ public class RussianRouletteControl : MonoBehaviour
 
     IEnumerator JimothyDeath()
     {   
+        Water1.SetActive(true);
+        Water2.SetActive(true);
         GameMaster.text = "Darn, You win this round.";
         yield return new WaitForSeconds(2f);
         russianRouletteGame.WinGame();

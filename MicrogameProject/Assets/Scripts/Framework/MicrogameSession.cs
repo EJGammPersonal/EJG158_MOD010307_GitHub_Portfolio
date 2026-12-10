@@ -41,7 +41,7 @@ namespace MicrogameCourse.Framework
             readyPanel.SetActive(true);
             playArea.SetActive(false);
             resultsPanel.SetActive(false);
-            timerText.text = string.Empty;
+            timerText.text = string.Empty;  
 
         }
 
