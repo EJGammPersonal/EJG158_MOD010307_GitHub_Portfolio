@@ -1,53 +1,87 @@
 # Performance Investigation and Optimisation
 
 ## Target
-**Microgame or framework component investigated:**  
-**Target platform / emulator / device:**  
-**Engine profiling or measurement tool used:**  
+**Microgame or framework component investigated: All Microgames**  
+**Target platform / emulator / device: PC & Mobile**  
+**Engine profiling or measurement tool used: Unity Analysis**  
 
 ## Initial Observation
-Describe the performance issue, constraint or optimisation opportunity you investigated.
+Initially the Scripts used Update over FixedUpdate, Which caused a lot of unnecessary CPU usage, as it would call the 
 
-Avoid assuming something is slow simply because it looks inefficient. Use measured evidence.
+## Baseline Measurement:
 
-## Baseline Measurement
+- Analysis of RC Plane Game before and after FixedUpdate changes 
 
 | Measure | Before |
 |---|---:|
-| Frame time | |
-| CPU | |
-| GPU | |
-| Memory | |
-| Allocations | |
-| Draw calls | |
-| Other | |
+| Frame time | 8.3ms|
+| CPU | 4.3ms |
+| GPU | 3.6
+| Memory | 5.45GB |
 
-Supporting evidence: `Evidence/Performance/...`
+- Analysis of Slot Machine Game
+  
+| Measure | Before |
+|---|---:|
+| Frame time | 8.3ms|
+| CPU | 3.8ms |
+| GPU | 3.3ms |
+| Memory | 5.41GB |
+
+- Analysis of Claw Machine Game
+  
+| Measure | Before |
+|---|---:|
+| Frame time | 8.3ms|
+| CPU | 6.21ms |
+| GPU | 3.9ms |
+| Memory | 5.23GB |
+
+
+Supporting evidence: Evidence/Media/PerformanceScreenshots
 
 ## Analysis
 Explain what the profiler or measurement suggested.
-
-Where relevant, relate the problem to code structure, repeated work, data handling, allocations, rendering, physics, searching or sorting, algorithmic efficiency or Big O notation.
+The Profiler Suggested using FixedUpdate over Update to try to minimise calling the same things repeatedly and use up power
 
 ## Change Implemented
-Explain what you changed and why.
+Changed to Fixed Update
 
-**Relevant commit / pull request:**
-- 
+
+
 
 ## Results
+- Analysis of RC Plane Game
+  
+| Measure | After |
+|---|---:|
+| Frame time | 8.3ms|
+| CPU | 2.1ms |
+| GPU | 1.5
+| Memory | 3.46GB |
 
-| Measure | Before | After | Difference |
-|---|---:|---:|---:|
-| | | | |
-| | | | |
+- Analysis of Slot Machine Game
+  
+| Measure | After |
+|---|---:|
+| Frame time | 8.3ms|
+| CPU | 3.0ms |
+| GPU | 2.5ms |
+| Memory | 3.03GB |
 
-Supporting evidence: `Evidence/Performance/...`
+- Analysis of Claw Machine Game
 
+| Measure | After |
+|---|---:|
+| Frame time | 8.3ms|
+| CPU | 3.36ms |
+| GPU | 3.06ms |
+| Memory | 3.22GB |
+
+Supporting evidence: Evidence/Media/PerformanceScreenshots
 ## Evaluation
 Was the optimisation worthwhile?
 
-Consider actual performance improvement, responsiveness, memory use, battery-sensitive work, maintainability, code readability, development time and limitations of the measurements.
+Overall this was a pretty simple change that yielded some incredibly worthwhile results without having any real impact on the Gameplay experience, By simply reducing how often something is called each frame, it greatly improved the rate at which the Game could render.
 
-## Further Work
-- 
+
