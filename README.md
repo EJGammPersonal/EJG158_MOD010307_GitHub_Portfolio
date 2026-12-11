@@ -131,7 +131,7 @@ For example:
 ## Physical Device
 
 1. Connect Android Device to Computer, Select Build and Run in Unity
-2. 
+2. Or use the Build APK
 3. 
 
 If physical-device testing was not possible, briefly state this here.
