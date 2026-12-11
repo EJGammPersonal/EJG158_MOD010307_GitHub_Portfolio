@@ -56,7 +56,9 @@ Focus on how the programming creates observable game behaviour rather than descr
 Relevant concepts may include variables and data types, methods and parameters, conditions and Boolean logic, classes and components, encapsulation, collections, loops, engine lifecycle methods, vectors, physics and events.
 
 ## Development Decisions
-Briefly explain one or two important programming decisions, including alternatives, limitations or trade-offs where appropriate.
+Briefly explain one or two important programming decisions, including alternatives, limitations or trade-offs where appropriate: 
+
+Friction vs Joints: The biggest decision by far for this project was deciding how the Claw Machine should interact with the Plushie when grabbing it and transporting it, A Joint would by far be the easier option for making a Claw Machine as it would allow for a much more consistent method of moving the Plushie's, with One claw attaching one joint to the Plushie, with a break force on each, it could easily simulate the "slipping" effect real claw machines exhibit where a grabbed Plushie manages to slip out, However I felt this was not a great demonstration of physics, as often the Plushie could end up just static on the Claw and make it much easier to grab the object, and by creating a link between the Plushie and the Claw it wasnt a realistic physics simulation. By using a Physics material and Hinge joints to apply the force, the Claw is a much better simulation of real physics and demonstrates a level of interaction that I found made the game much more enjoyable, as it amplifies the need for precision and can really change how easy a certain Plushie is to obtain based on their rotation 
 
 ## Testing
 Summarise the main testing carried out for this game.
@@ -64,12 +66,11 @@ Summarise the main testing carried out for this game.
 Detailed evidence should be recorded in [Testing documentation](../../Documentation/Testing.md).
 
 ## Development History
-**Relevant feature branch:** `feature/...`
-
-**Relevant pull request(s):**
-- #
-
-
+**Relevant feature branch:** 
+[Week 3 Branch 2](https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/tree/Week3Branch2) - Claw Machine creation
+[Week 5 Branch 1](https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/tree/Week5Branch1) - Plushie Instantiation Script
+[Week 10 Branch 1](https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/tree/Week10-Branch1) Hinge Joints Experimentation
+[Advanced Features](https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/tree/Experimental-Advanced-Features) - Conversion to 3D Project
 Do not reproduce information here if it is already clearly documented in the linked pull request.
 
 ## Current Limitations
