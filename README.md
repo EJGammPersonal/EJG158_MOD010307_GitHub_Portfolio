@@ -6,8 +6,8 @@
 **Module:** MOD010307 Mobile Game Programming  
 **Engine / Version: 6000.3.17f1**  
 **Programming Language: C#**  
-**Final Release / Tag:**  
-**Final Commit:**  
+**Final Release / Tag: v0.1**  
+**Final Commit: 4a439d3f026d22120a07dc8063b07490e27bef5f**  
 
 ---
 
