@@ -53,14 +53,12 @@ An alternative to using the turn count value checked against the random range bu
 
 ## Testing
 Summarise the main testing carried out for this game.
-Debug Logging
-Issue Logging
-Frame Data Analysis
+- Debug Logging
+- Issue Logging
+- Frame Data Analysis
 
 Detailed evidence should be recorded in [Testing documentation](../../Documentation/Testing.md).
 
-## Development History
-**Relevant feature branch:** 
 ## Development History
 **Relevant feature branch:** 
 [Week 10 Branch 1](https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/tree/Week10-Branch1)
