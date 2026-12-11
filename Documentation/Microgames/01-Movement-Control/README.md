@@ -83,8 +83,8 @@ Detailed evidence should be recorded in [Testing documentation](../../Documentat
 Do not reproduce information here if it is already clearly documented in the linked pull request.
 
 ## Current Limitations
-- 
-- 
+- Player controls aren't quite as diverse as I would've liked, Without the Joystick feature, precision has been traded off for Reliable intuitive controls
+- Scale of Game is small which makes some random ring spawns a bit too easy to collect, this is a result of the time limit and simplicity of the game, with a larger project adding obstacles like Trees, Cars and Buildings that the player has to navigate through would be ideal
 
 ## Demonstration
 `Evidence/Media/...`
