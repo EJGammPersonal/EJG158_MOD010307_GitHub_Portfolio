@@ -2,10 +2,10 @@
 
 ## Microgame Programming Portfolio
 
-**Student ID:**  
+**Student ID: 2109574**  
 **Module:** MOD010307 Mobile Game Programming  
-**Engine / Version:**  
-**Programming Language:**  
+**Engine / Version: 6000.3.17f1**  
+**Programming Language: C#**  
 **Final Release / Tag:**  
 **Final Commit:**  
 
@@ -35,8 +35,8 @@ The repository history, branches and pull requests form part of the assessment e
 
 ## 1. Movement and Control
 
-**Game title:**  
-**Location:** [Microgame documentation](Microgames/01-Movement-Control/README.md)
+**Game title: RC Plane Game**  
+**Location:** [Microgame documentation](Documentation/Microgames/01-Movement-Control/README.md)
 
 **Main technical focus:**  
 Player movement, navigation or aiming using input, vectors, delta time and game state.
@@ -45,8 +45,8 @@ Player movement, navigation or aiming using input, vectors, delta time and game 
 
 ## 2. Physics and Interaction
 
-**Game title:**  
-**Location:** [Microgame documentation](Microgames/02-Physics-Interaction/README.md)
+**Game title: Claw Machine Game**  
+**Location:** [Microgame documentation](Documentation/Microgames/02-Physics-Interaction/README.md)
 
 **Main technical focus:**  
 Physics-based gameplay using forces, velocity, gravity, collisions, triggers or related systems.
@@ -55,8 +55,8 @@ Physics-based gameplay using forces, velocity, gravity, collisions, triggers or 
 
 ## 3. Timing, State and Logic
 
-**Game title:**  
-**Location:** [Microgame documentation](Microgames/03-Timing-State-Logic/README.md)
+**Game title: Russian Roulette**  
+**Location:** [Microgame documentation](Documentation/Microgames/03-Timing-State-Logic/README.md)
 
 **Main technical focus:**  
 Timing, sequencing, changing game states, rules, success/failure conditions or reaction-based gameplay.
@@ -64,8 +64,8 @@ Timing, sequencing, changing game states, rules, success/failure conditions or r
 
 ## 4. Data, Collections and Algorithms
 
-**Game title:**  
-**Location:** [Microgame documentation](Microgames/04-Data-Collections-Algorithms/README.md)
+**Game title: Slot Machine**  
+**Location:** [Microgame documentation](Documentation/Microgames/04-Data-Collections-Algorithms/README.md)
 
 **Main technical focus:**  
 Arrays, lists or other collections together with searching, sorting or ordered data.
