@@ -31,32 +31,6 @@ The repository history, branches and pull requests form part of the assessment e
 
 ---
 
-## Creating the Unity Project
-
-After cloning this repository:
-
-1. Open Unity Hub.
-2. Create a new Unity 6 project.
-3. Set the project name to `MobileGameProject`.
-4. Set the project location to the root folder of this repository.
-5. Unity should create the folder:
-
-   `MobileGameProject/`
-
-6. Confirm that the Unity project contains:
-
-   - `MobileGameProject/Assets/`
-   - `MobileGameProject/Packages/`
-   - `MobileGameProject/ProjectSettings/`
-
-7. Open the project in Unity and confirm that it runs correctly.
-8. Commit the newly created Unity project files to the repository.
-9. Delete this **Creating the Unity Project** section from the README once setup is complete.
-
-> The Unity project may use a different suitable name if preferred. It should be created directly within the root of this repository rather than inside an additional manually-created project folder.
-
----
-
 # Microgames
 
 ## 1. Movement and Control
@@ -66,14 +40,6 @@ After cloning this repository:
 
 **Main technical focus:**  
 Player movement, navigation or aiming using input, vectors, delta time and game state.
-
-### Primary student-authored scripts
-
-_Add links to the scripts presented as evidence for this microgame._
-
-### Key pull requests
-
-_Add links to pull requests showing the development and refinement of this microgame._
 
 ---
 
@@ -85,14 +51,6 @@ _Add links to pull requests showing the development and refinement of this micro
 **Main technical focus:**  
 Physics-based gameplay using forces, velocity, gravity, collisions, triggers or related systems.
 
-### Primary student-authored scripts
-
-_Add links to the scripts presented as evidence for this microgame._
-
-### Key pull requests
-
-_Add links to pull requests showing the development and refinement of this microgame._
-
 ---
 
 ## 3. Timing, State and Logic
@@ -103,15 +61,6 @@ _Add links to pull requests showing the development and refinement of this micro
 **Main technical focus:**  
 Timing, sequencing, changing game states, rules, success/failure conditions or reaction-based gameplay.
 
-### Primary student-authored scripts
-
-_Add links to the scripts presented as evidence for this microgame._
-
-### Key pull requests
-
-_Add links to pull requests showing the development and refinement of this microgame._
-
----
 
 ## 4. Data, Collections and Algorithms
 
@@ -121,21 +70,11 @@ _Add links to pull requests showing the development and refinement of this micro
 **Main technical focus:**  
 Arrays, lists or other collections together with searching, sorting or ordered data.
 
-### Primary student-authored scripts
-
-_Add links to the scripts presented as evidence for this microgame._
-
-### Key pull requests
-
-_Add links to pull requests showing the development and refinement of this microgame._
-
 ---
 
 # Shared Framework
 
 See [Framework documentation](Documentation/Framework.md).
-
-The framework documentation should explain how the microgames are connected and identify any permitted AI-supported development used to create, review or integrate the framework.
 
 ---
 
@@ -186,16 +125,12 @@ _Explain how the submitted project can be run using the emulator used during dev
 For example:
 
 1. Open the Unity project.
-2. 
-3. 
+2. Use the Attatched Build
+
 
 ## Physical Device
 
-_If physical-device testing was carried out, explain how the project can be built or run on the target device._
-
-For example:
-
-1. 
+1. Connect Android Device to Computer, Select Build and Run in Unity
 2. 
 3. 
 
