@@ -54,6 +54,10 @@ When Fairplay is activated, The Result is determined by the displayed object tha
 
 https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/blob/7ef2d7d09027bb64816411ecab202ab84c4bb0f1/MicrogameProject/Assets/Scripts/Microgames/SlotMachineGame/Scripts/SlotMachine.cs#L174-L228
 
+This section below is how the Data is checked and sorted into a Algorithm which checks the result sprites against each other, receiving the values from the 3 SlotMachineScripts as "a" "b" and "c", this then compares the Data received to each other, if it finds a match for Triple or Pairs, the Algorithm finds the value of the result e.g. a 100 if all three slots are Cherries, 10 if only two are cherries, and if the result finds no pairs, it returns a value of 0.
+
+https://github.com/EJGammPersonal/EJG158_MOD010307_GitHub_Portfolio/blob/368b012240ff4e5333927d5c2c44048cb7f057a6/MicrogameProject/Assets/Scripts/Microgames/SlotMachineGame/Scripts/ScoreWeighting.cs#L23-L76
+
 Focus on how the programming creates observable game behaviour rather than describing every line of code.
 
 
